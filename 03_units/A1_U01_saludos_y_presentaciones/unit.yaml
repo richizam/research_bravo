@@ -1,0 +1,254 @@
+id: A1_U01
+titulo: "Saludos y presentaciones"
+nivel: A1
+numero_unidad: 1
+
+tema_central: >
+  El estudiante aprende a saludar, despedirse y presentarse en contextos cotidianos
+  formales e informales. La situación comunicativa central es el primer encuentro con
+  una persona desconocida: el estudiante puede decir quién es, de dónde viene y a qué
+  se dedica, y puede hacer las mismas preguntas a su interlocutor.
+
+duracion_estimada: "4–5 horas de práctica activa"
+
+unidades_prerequisito: []
+
+funciones_comunicativas:
+  - "Saludar y despedirse en contextos formales e informales"
+  - "Presentarse indicando nombre, procedencia y profesión"
+  - "Preguntar y dar información personal básica: nombre, nacionalidad, profesión, edad"
+  - "Deletrear el nombre propio y comprender el deletreo de otros"
+  - "Reaccionar ante una presentación: Mucho gusto, Encantado/a, Igualmente"
+
+vocabulario_clave:
+  - campo: "Saludos y despedidas"
+    terminos:
+      - "hola"
+      - "buenos días"
+      - "buenas tardes"
+      - "buenas noches"
+      - "¿Cómo estás? (informal)"
+      - "¿Cómo está usted? (formal)"
+      - "bien, muy bien, regular, mal"
+      - "adiós, hasta luego, hasta mañana, hasta pronto, chao"
+  - campo: "Fórmulas de presentación"
+    terminos:
+      - "¿Cómo te llamas? / ¿Cómo se llama usted?"
+      - "Me llamo... / Soy... / Mi nombre es..."
+      - "¿De dónde eres? / ¿De dónde es usted?"
+      - "Soy de... / Soy [nacionalidad]"
+      - "¿A qué te dedicas? / ¿Cuál es tu profesión?"
+      - "Mucho gusto. / Encantado/a. / Igualmente."
+  - campo: "Nacionalidades básicas"
+    terminos:
+      - "español/española"
+      - "americano/americana"
+      - "mexicano/mexicana"
+      - "argentino/argentina"
+      - "colombiano/colombiana"
+      - "chino/china"
+      - "francés/francesa"
+      - "inglés/inglesa"
+  - campo: "Profesiones básicas"
+    terminos:
+      - "estudiante"
+      - "profesor/profesora"
+      - "médico/médica"
+      - "ingeniero/ingeniera"
+      - "arquitecto/arquitecta"
+      - "enfermero/enfermera"
+  - campo: "Números 0–20"
+    terminos:
+      - "cero, uno, dos, tres, cuatro, cinco"
+      - "seis, siete, ocho, nueve, diez"
+      - "once, doce, trece, catorce, quince"
+      - "dieciséis, diecisiete, dieciocho, diecinueve, veinte"
+
+contenido_gramatical:
+  - tipo: "nuevo"
+    descripcion: "Verbo ser en presente: soy, eres, es (somos, son en reconocimiento pasivo)"
+  - tipo: "nuevo"
+    descripcion: "Verbo llamarse en presente: me llamo, te llamas, se llama"
+  - tipo: "nuevo"
+    descripcion: "Verbo tener para la edad (forma parcial): tengo, tienes"
+  - tipo: "nuevo"
+    descripcion: "Pronombres personales sujeto: yo, tú, él, ella, usted"
+  - tipo: "nuevo"
+    descripcion: "Concordancia de género en adjetivos de nacionalidad y profesión: español/española"
+  - tipo: "nuevo"
+    descripcion: "Interrogativos: ¿cómo?, ¿de dónde?, ¿cuántos?"
+  - tipo: "nuevo"
+    descripcion: "Omisión del pronombre sujeto: 'Soy médico' más natural que 'Yo soy médico'"
+  - tipo: "nuevo"
+    descripcion: "Ausencia de artículo con profesiones después de ser: 'Soy médico' (no 'Soy un médico')"
+
+contenido_fonetico:
+  - "Pronunciación del alfabeto español: énfasis en j /x/, h (muda), ñ /ɲ/, v igual que b"
+  - "Las cinco vocales puras del español: /a/, /e/, /i/, /o/, /u/ — sin diptongación (contraste con el inglés)"
+  - "Acento en palabras frecuentes: México [méjiko], español [espa'ɲol], inglés [iŋ'gles]"
+  - "Entonación de preguntas: ascendente en sí/no, descendente en preguntas con interrogativo"
+
+habilidades_objetivo:
+  - A1-SK-001
+  - A1-SK-002
+  - A1-SK-003
+  - A1-SK-004
+  - A1-SK-005
+  - A1-SK-018
+
+declaraciones_puedo_hacer:
+  - "Puedo saludar y despedirme de forma apropiada en situaciones formales e informales en español."
+  - "Puedo presentarme indicando mi nombre, mi país de origen y mi profesión."
+  - "Puedo preguntar el nombre, la procedencia y la profesión de una persona y entender su respuesta."
+  - "Puedo deletrear mi nombre y entender cuando alguien deletrea el suyo."
+  - "Puedo reaccionar de forma apropiada cuando alguien me presenta a una tercera persona."
+
+contenido_cultural:
+  nota: >
+    En el mundo hispanohablante, los saludos físicos varían según el país y el contexto.
+    En España y América Latina, el saludo en contextos informales suele incluir besos en la mejilla
+    (uno en la mayoría de países latinoamericanos, dos en España). Entre hombres, predomina el
+    apretón de manos en contextos formales y el abrazo entre amigos. El saludo físico es una norma
+    social, no una elección personal, y rechazarlo puede interpretarse como distancia fría.
+  variacion_regional: >
+    En España: trato de tú frecuente incluso en contextos semiformales.
+    En Colombia y Centroamérica: uso extendido de usted incluso entre amigos y familiares.
+    En Argentina: el vos (no introducido hasta A2) reemplaza al tú en el habla cotidiana.
+    En México: mezcla de tú y usted según contexto y región.
+  contraste_cultural: >
+    En la cultura anglófona, presentarse con el nombre de pila es estándar en casi cualquier
+    contexto. En español, el registro formal puede requerir el apellido o el título (señor/señora
+    + apellido). El estudiante anglófono debe aprender cuándo tutear y cuándo usar usted,
+    distinción que no existe en inglés moderno.
+
+actividades:
+  - id: A1_U01_ACT01
+    tipo: "input"
+    descripcion: >
+      El estudiante escucha (o lee) tres diálogos cortos de presentación en contextos diferentes:
+      (a) dos desconocidos en una fiesta informal, (b) primera reunión de trabajo formal,
+      (c) dos estudiantes en clase. Después responde preguntas de comprensión: ¿Cómo se llama?
+      ¿De dónde es? ¿A qué se dedica?
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-001
+      - A1-SK-002
+      - A1-SK-003
+
+  - id: A1_U01_ACT02
+    tipo: "output_guiado"
+    descripcion: >
+      El estudiante completa un formulario de presentación con sus propios datos. Luego une
+      con flechas saludos con sus contextos apropiados (formal/informal). Finalmente, ordena
+      las frases de un diálogo de presentación que aparecen desordenadas.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-002
+      - A1-SK-003
+      - A1-SK-018
+
+  - id: A1_U01_ACT03
+    tipo: "practica"
+    descripcion: >
+      El estudiante recibe una tarjeta de identidad ficticia y usa esos datos para responder
+      preguntas del agente de IA. El agente pregunta en orden aleatorio: nombre, procedencia,
+      profesión, edad. Proporciona retroalimentación inmediata y reformula las respuestas
+      incorrectas.
+    duracion_estimada: "30–35 minutos"
+    habilidades_trabajadas:
+      - A1-SK-001
+      - A1-SK-002
+      - A1-SK-003
+      - A1-SK-004
+
+  - id: A1_U01_ACT04
+    tipo: "aplicacion"
+    descripcion: >
+      El estudiante mantiene una conversación de presentación libre con el agente de IA, que
+      simula ser una persona nueva en un curso de idiomas. El estudiante debe: (1) saludar
+      apropiadamente, (2) presentarse con datos reales, (3) preguntar al interlocutor,
+      (4) deletrear su apellido cuando se le pide, y (5) despedirse. Sin plantilla de apoyo.
+      Retroalimentación posterior a la conversación.
+    duracion_estimada: "20–30 minutos"
+    habilidades_trabajadas:
+      - A1-SK-001
+      - A1-SK-002
+      - A1-SK-003
+      - A1-SK-004
+      - A1-SK-005
+
+recursos_recomendados:
+  - "Aula Internacional Nueva Edición 1 (A1), Editorial Difusión — unidad de presentación"
+  - "Gramática básica del estudiante de español, Coste et al., Difusión — sección: pronombres y verbo ser"
+  - "DRAE en línea: para consultar el género de sustantivos de profesiones"
+  - "Corpus del Español (Mark Davies): para ejemplos naturales de saludos en distintas variedades"
+  - "Fonética para profesores de español, A. Hidalgo Navarro & M. Quilis Merín — capítulo sobre vocales"
+
+criterios_evaluacion:
+  - id: A1-CR-001
+    descripcion: "El estudiante produce una presentación oral propia (nombre, procedencia, profesión, edad) comprensible"
+    nivel_minimo: >
+      Proporciona al menos tres datos correctos en frases simples, aunque con errores de
+      pronunciación o gramática que no impidan la comprensión.
+    nivel_optimo: >
+      Proporciona los cuatro datos con pronunciación comprensible, concordancia de género
+      correcta y fluidez básica, sin necesidad de repetición.
+
+  - id: A1-CR-002
+    descripcion: "El estudiante utiliza el saludo apropiado para el contexto (formal vs. informal)"
+    nivel_minimo: >
+      Usa un saludo válido en ambos contextos, aunque no siempre el más adecuado para el registro.
+    nivel_optimo: >
+      Distingue con consistencia entre hola/¿qué tal? (informal) y buenos días/buenas tardes +
+      usted (formal) en todos los intercambios de la tarea.
+
+  - id: A1-CR-003
+    descripcion: "El estudiante deletrea su apellido con precisión cuando se le pide"
+    nivel_minimo: >
+      Deletrea las letras reconocibles para el interlocutor, con al menos el 70% de las letras
+      pronunciadas correctamente.
+    nivel_optimo: >
+      Deletrea el apellido completo con pronunciación correcta de todas las letras, incluyendo
+      las que difieren del inglés (j, h, ñ, v/b).
+
+  - id: A1-CR-004
+    descripcion: "El estudiante reacciona apropiadamente cuando le presentan a una tercera persona"
+    nivel_minimo: >
+      Produce al menos una fórmula de cortesía (Mucho gusto o Encantado/a) en el momento apropiado.
+    nivel_optimo: >
+      Usa la fórmula correcta y prosigue la interacción con al menos una pregunta o comentario
+      dirigido a la tercera persona.
+
+notas_pedagogicas: >
+  La unidad de apertura tiene una carga cognitiva alta porque el estudiante asimila el sistema
+  fonológico del español al mismo tiempo que aprende el vocabulario de presentación. No se
+  recomienda sobrecargar con gramática explícita: los paradigmas verbales completos pueden ser
+  desalentadores. Introducir solo formas de primera y segunda persona del singular en actividades
+  guiadas; las demás emergen naturalmente del input.
+
+  El error más frecuente es el uso del artículo con profesiones después de ser ("Soy un médico"),
+  interferencia directa del inglés. La nota de contraste gramatical debe aparecer con prominencia
+  visual.
+
+  El deletreo es una habilidad que los estudiantes suelen infravalorar y que resulta esencial en
+  situaciones reales (dar el nombre por teléfono, registrarse en un hotel). Dedicar más tiempo
+  del esperado a la práctica del alfabeto.
+
+  El agente de IA debe ser especialmente paciente en esta primera unidad: el estudiante aún no
+  tiene estrategias para pedir aclaraciones en español.
+
+perfil_aprendiz:
+  motivacion_principal:
+    - "Viajes: directamente aplicable desde el primer día en un país hispanohablante"
+    - "Relaciones sociales: presentarse a amigos, pareja o familia hispanohablante"
+    - "Trabajo: presentaciones en reuniones internacionales o con clientes hispanohablantes"
+  dificultades_esperadas:
+    - "Pronunciación del alfabeto: j, h (muda), ñ y v/b son sistemáticamente problemáticas"
+    - "Concordancia de género en adjetivos de nacionalidad: francesa vs. francés"
+    - "Resistencia a distinguir tuteo/ustedeo: el estudiante anglófono no tiene equivalente cultural"
+  adaptaciones_posibles:
+    - "Alta ansiedad lingüística: comenzar con más tiempo de solo comprensión antes de pedir producción"
+    - "Conocimiento de lenguas romances: acelerar pronunciación y enfocarse en diferencias pragmáticas"
+    - "Bajo nivel de alfabetización en L1: sesiones adicionales dedicadas al alfabeto español"
+
+estado: "revisado"

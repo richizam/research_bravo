@@ -1,0 +1,364 @@
+id: A1_U10
+titulo: "Repaso y cierre del nivel A1"
+nivel: A1
+numero_unidad: 10
+
+tema_central: >
+  El estudiante integra y consolida todos los contenidos del nivel A1 en una evaluación sumativa.
+  Esta unidad NO introduce contenido nuevo: organiza el repaso por bloques temáticos y culmina en
+  una producción autobiográfica oral y escrita que demuestra la competencia comunicativa alcanzada
+  en el nivel. La situación comunicativa central es la presentación autobiográfica completa del
+  estudiante ante un interlocutor desconocido.
+
+duracion_estimada: "6–8 horas de práctica activa (unidad de mayor duración por su carácter integrador y evaluativo)"
+
+unidades_prerequisito:
+  - A1_U01
+  - A1_U02
+  - A1_U03
+  - A1_U04
+  - A1_U05
+  - A1_U06
+  - A1_U07
+  - A1_U08
+  - A1_U09
+
+funciones_comunicativas:
+  - "Integración de todas las funciones de A1: presentarse, pedir en restaurante y tienda, describir personas y familia"
+  - "Dar y pedir instrucciones de orientación en la ciudad"
+  - "Describir la rutina diaria con horarios y frecuencia"
+  - "Expresar gustos, preferencias y proponer planes de ocio"
+  - "Describir la vida profesional o académica y las habilidades"
+  - "Describir la vivienda y ubicar objetos"
+
+vocabulario_clave:
+  - campo: "Bloque 1 — Presentación personal"
+    terminos:
+      - "repaso de U01: saludos, datos personales, nacionalidad, profesión, estado civil"
+  - campo: "Bloque 2 — El restaurante"
+    terminos:
+      - "repaso de U02: menú, pedido, cuenta, restricciones alimentarias"
+  - campo: "Bloque 3 — Las compras"
+    terminos:
+      - "repaso de U03: ropa, colores, tallas, precios, transacción"
+  - campo: "Bloque 4 — La familia"
+    terminos:
+      - "repaso de U04: parentesco, descripción física, edad, posesivos"
+  - campo: "Bloque 5 — La ciudad"
+    terminos:
+      - "repaso de U05: lugares, instrucciones, preposiciones, estar locativo"
+  - campo: "Bloque 6 — La rutina"
+    terminos:
+      - "repaso de U06: verbos reflexivos, irregulares, hora, frecuencia"
+  - campo: "Bloque 7 — El ocio"
+    terminos:
+      - "repaso de U07: gustos, gustar, preferencias, propuestas, acuerdo/desacuerdo"
+  - campo: "Bloque 8 — El trabajo y los estudios"
+    terminos:
+      - "repaso de U08: profesiones, habilidades, saber/poder"
+  - campo: "Bloque 9 — La casa"
+    terminos:
+      - "repaso de U09: tipos de vivienda, habitaciones, muebles, hay/estar, ubicación"
+
+contenido_gramatical:
+  - tipo: "repaso"
+    descripcion: "Verbos ser/estar: identificación, características permanentes, localización, estado"
+  - tipo: "repaso"
+    descripcion: "Haber (hay) para existencia — invariable en número en este uso"
+  - tipo: "repaso"
+    descripcion: "Verbos reflexivos con pronombres: me/te/se/nos/os/se + verbos de rutina"
+  - tipo: "repaso"
+    descripcion: "Verbos irregulares frecuentes: tener, ir, volver, dormir, empezar, hacer, salir, saber, poder, querer, pedir"
+  - tipo: "repaso"
+    descripcion: "Verbos tipo gustar: gustar, encantar, interesar, odiar, molestar — pronombre indirecto + verbo concordado"
+  - tipo: "repaso"
+    descripcion: "Artículos definidos e indefinidos con sustantivos de todos los campos léxicos"
+  - tipo: "repaso"
+    descripcion: "Concordancia de género y número en adjetivos y posesivos"
+  - tipo: "repaso"
+    descripcion: "Adjetivos posesivos: mi/tu/su/nuestro/vuestro con concordancia correcta"
+  - tipo: "repaso"
+    descripcion: "Preposiciones de lugar y movimiento; contracciones obligatorias al/del"
+  - tipo: "repaso"
+    descripcion: "Expresiones de frecuencia y de tiempo; estructura de la hora"
+  - tipo: "nota_pedagogica"
+    descripcion: "El foco en U10 es el uso fluido e integrado, no el aprendizaje de nuevas reglas. Los errores en la evaluación sumativa son diagnósticos para la planificación del nivel A2."
+
+contenido_fonetico:
+  - "Repaso de las cinco vocales puras del español (U01)"
+  - "Consonantes problemáticas para anglófonos: j/g (/x/), h (muda), ñ (/ɲ/), ll/y (/ʝ/), v/b (/b/)"
+  - "Diptongos frecuentes: ie (quiero, tiempo), ue (puedo, vuelvo)"
+  - "Acento prosódico en palabras de vocabulario activo de A1"
+  - "Entonación de preguntas, afirmaciones y exclamaciones"
+  - "Enlace entre palabras en el habla conectada (al aeropuerto, del este)"
+
+habilidades_objetivo:
+  - A1-SK-CO-001
+  - A1-SK-CO-002
+  - A1-SK-CO-003
+  - A1-SK-CO-004
+  - A1-SK-CO-005
+  - A1-SK-CO-006
+  - A1-SK-CO-007
+  - A1-SK-CE-001
+  - A1-SK-CE-002
+  - A1-SK-CE-003
+  - A1-SK-CE-004
+  - A1-SK-CE-005
+  - A1-SK-CE-006
+  - A1-SK-EO-001
+  - A1-SK-EO-002
+  - A1-SK-EO-003
+  - A1-SK-EO-004
+  - A1-SK-EO-005
+  - A1-SK-EO-006
+  - A1-SK-EO-007
+  - A1-SK-EO-008
+  - A1-SK-EO-009
+  - A1-SK-EO-010
+  - A1-SK-EO-011
+  - A1-SK-EO-012
+  - A1-SK-EO-013
+  - A1-SK-EO-014
+  - A1-SK-EE-001
+  - A1-SK-EE-002
+  - A1-SK-EE-003
+  - A1-SK-EE-004
+  - A1-SK-EE-005
+  - A1-SK-IO-001
+  - A1-SK-IO-002
+  - A1-SK-IO-003
+  - A1-SK-IO-004
+  - A1-SK-IO-005
+
+declaraciones_puedo_hacer:
+  - "Puedo presentarme en español de forma completa: nombre, origen, profesión, familia, rutina, gustos y hogar."
+  - "Puedo mantener una conversación básica sobre temas cotidianos durante al menos 5–10 minutos."
+  - "Puedo manejarme en situaciones prácticas básicas: un restaurante, una tienda, orientarme en una ciudad."
+  - "Puedo entender la idea principal de un texto sencillo o un mensaje corto en español."
+  - "Puedo escribir un texto autobiográfico coherente de 80–100 palabras en español."
+  - "Tengo las herramientas gramaticales y léxicas básicas para empezar el nivel A2."
+
+contenido_cultural:
+  nota: >
+    Esta unidad de cierre es una oportunidad para reflexionar sobre el mundo hispanohablante como
+    conjunto diverso. Los temas culturales de las nueve unidades anteriores cubren aspectos fundamentales
+    de la vida cotidiana en cualquier país hispanohablante, pero con variaciones significativas entre
+    países, regiones y generaciones.
+  variacion_regional: >
+    El estudiante ha aprendido a lo largo del nivel A1 que el español tiene variaciones léxicas,
+    pragmáticas y fonéticas importantes: jersey/chompa/pulóver son la misma prenda; tú/usted/vos
+    son pronombres de segunda persona según el contexto y el país. Esta conciencia metalingüística
+    es una competencia cultural de primer nivel que el estudiante A1 ya ha comenzado a desarrollar.
+  contraste_cultural: >
+    El estudiante que completa el nivel A1 puede interactuar con hablantes nativos en situaciones
+    cotidianas controladas. El mayor choque cultural que probablemente experimente no es léxico sino
+    pragmático: la directividad del español, la distancia social diferente y el ritmo de habla natural
+    que puede percibir como muy rápido. Estos son puntos de trabajo para el nivel A2.
+
+actividades:
+  - id: A1_U10_ACT01
+    tipo: "input"
+    descripcion: >
+      El estudiante escucha el monólogo de Marta, hispanohablante nativa (española, Madrid, 34 años),
+      que se presenta de forma completa: nombre y origen, profesión y trabajo, familia, rutina diaria,
+      aficiones, descripción de su piso y un recuerdo de ir de compras. El habla es natural pero
+      moderadamente lenta. El estudiante completa una ficha con la información clave organizada por
+      bloques. Esta actividad sirve como diagnóstico de comprensión oral del nivel.
+    duracion_estimada: "30–35 minutos"
+    habilidades_trabajadas:
+      - A1-SK-CO-001
+      - A1-SK-CO-002
+      - A1-SK-CO-003
+      - A1-SK-CO-004
+      - A1-SK-CO-005
+      - A1-SK-CO-006
+      - A1-SK-CO-007
+
+  - id: A1_U10_ACT02
+    tipo: "output_guiado"
+    descripcion: >
+      El agente guía al estudiante a través de los nueve bloques temáticos de A1 con preguntas de
+      activación y ejercicios breves de producción guiada. Para cada bloque el estudiante produce
+      oralmente 3–5 frases y resuelve un ejercicio escrito breve. El agente identifica las áreas con
+      más errores para orientar el repaso autónomo previo a la evaluación. Actividad de preparación,
+      no de evaluación.
+    duracion_estimada: "60–70 minutos (dividida en sesiones por bloque temático)"
+    habilidades_trabajadas:
+      - A1-SK-EO-001
+      - A1-SK-EO-002
+      - A1-SK-EO-003
+      - A1-SK-EO-004
+      - A1-SK-EO-005
+      - A1-SK-EO-006
+      - A1-SK-EO-007
+      - A1-SK-EO-008
+      - A1-SK-EO-009
+      - A1-SK-EO-010
+      - A1-SK-EO-011
+      - A1-SK-EO-012
+      - A1-SK-EO-013
+      - A1-SK-EO-014
+
+  - id: A1_U10_ACT03
+    tipo: "practica"
+    descripcion: >
+      El agente y el estudiante mantienen una conversación libre de 10–15 minutos sobre temas mezclados
+      de A1. El agente introduce cambios de tema naturales: de la presentación personal a la familia,
+      de la familia al trabajo, del trabajo a la rutina, de la rutina al ocio, del ocio a la vivienda.
+      El estudiante no sabe el orden de los temas de antemano. Sin corrección en tiempo real; el agente
+      recopila los errores más frecuentes para el feedback posterior. Simula la dinámica de una conversación
+      real con un hispanohablante nativo.
+    duracion_estimada: "30–35 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-001
+      - A1-SK-EO-002
+      - A1-SK-EO-003
+      - A1-SK-EO-009
+      - A1-SK-EO-010
+      - A1-SK-EO-011
+      - A1-SK-EO-012
+      - A1-SK-EO-013
+      - A1-SK-IO-001
+      - A1-SK-IO-004
+      - A1-SK-IO-005
+
+  - id: A1_U10_ACT04
+    tipo: "aplicacion"
+    descripcion: >
+      Evaluación sumativa del nivel A1 en dos partes.
+
+      PARTE ORAL (25–30 min): Presentación autobiográfica de 3 minutos SIN apoyo de notas ni guión,
+      cubriendo de forma autónoma: presentación personal, familia, trabajo o estudios, rutina diaria,
+      gustos y aficiones, descripción del hogar. Al finalizar, el agente hace 5 preguntas de seguimiento
+      de cualquiera de los bloques temáticos.
+
+      PARTE ESCRITA (20–25 min): Texto autobiográfico de 80–100 palabras incluyendo información de
+      al menos cinco bloques temáticos distintos. Se permite el diccionario para léxico fuera del nivel A1,
+      no traductores automáticos.
+
+      Evaluación con rúbricas de rubrics_A1.md: Rúbrica 6 (tarea integradora oral) para la parte oral
+      y Rúbrica 3 (texto escrito) para la parte escrita.
+    duracion_estimada: "45–60 minutos"
+    habilidades_trabajadas:
+      - A1-SK-CO-001
+      - A1-SK-CO-002
+      - A1-SK-CO-003
+      - A1-SK-CO-004
+      - A1-SK-CO-005
+      - A1-SK-CO-006
+      - A1-SK-CO-007
+      - A1-SK-EO-001
+      - A1-SK-EO-002
+      - A1-SK-EO-003
+      - A1-SK-EO-009
+      - A1-SK-EO-010
+      - A1-SK-EO-011
+      - A1-SK-EO-012
+      - A1-SK-EO-013
+      - A1-SK-EE-001
+      - A1-SK-EE-002
+      - A1-SK-EE-003
+      - A1-SK-EE-004
+      - A1-SK-EE-005
+      - A1-SK-IO-001
+      - A1-SK-IO-004
+      - A1-SK-IO-005
+
+recursos_recomendados:
+  - "Todas las referencias bibliográficas de A1_U01 a A1_U09 (para repaso específico por área)"
+  - "Portfolio Europeo de las Lenguas (Consejo de Europa): el estudiante puede completar la autoevaluación A1"
+  - "Videos de presentaciones personales en español en YouTube: input auténtico de nivel A1–A2"
+  - "Aplicaciones de práctica oral: Pimsleur, Language Transfer (español), Coffee Break Spanish"
+  - "05_evaluation/rubrics_A1.md — rúbricas de evaluación del nivel A1 (referencia obligatoria para la tarea sumativa)"
+
+criterios_evaluacion:
+  - id: A1-CR-029
+    descripcion: "El estudiante abarca al menos seis de los nueve bloques temáticos del nivel A1 en la presentación oral sumativa"
+    nivel_minimo: >
+      Cubre al menos cuatro bloques de forma reconocible, aunque algunos sean muy breves o con
+      errores significativos.
+    nivel_optimo: >
+      Cubre seis o más bloques con información sustancial y coherente, haciendo transiciones naturales
+      entre los temas.
+
+  - id: A1-CR-030
+    descripcion: "El estudiante demuestra riqueza léxica adecuada al nivel A1 usando vocabulario de distintas unidades"
+    nivel_minimo: >
+      Usa vocabulario de al menos cuatro áreas temáticas distintas con un mínimo de 40 palabras
+      de contenido diferentes en la evaluación oral y escrita combinada.
+    nivel_optimo: >
+      Usa vocabulario variado de seis o más áreas temáticas, evita repeticiones excesivas y demuestra
+      dominio activo de más de 70 palabras de contenido.
+
+  - id: A1-CR-031
+    descripcion: "El estudiante produce frases gramaticalmente correctas o con errores que no impiden la comprensión"
+    nivel_minimo: >
+      Produce frases comprensibles aunque con errores frecuentes de concordancia, conjugación o
+      estructura; los errores no impiden la comunicación en la mayor parte de los casos.
+    nivel_optimo: >
+      Produce frases con corrección básica consistente: concordancia adjetival, conjugación de verbos
+      frecuentes y uso de ser/estar/haber con menos de un error por diez oraciones.
+
+  - id: A1-CR-032
+    descripcion: "El estudiante habla de forma fluida y autónoma durante al menos 2 minutos continuos sin apoyo externo"
+    nivel_minimo: >
+      Produce al menos 90 segundos de habla continua con pausas de planificación breves y requiere
+      como máximo dos ayudas del agente para retomar el hilo.
+    nivel_optimo: >
+      Habla durante 3 minutos o más de forma fluida y autónoma, con pausas de planificación naturales
+      y sin necesidad de apoyo del agente.
+
+  - id: A1-CR-033
+    descripcion: "El estudiante produce un texto escrito autobiográfico de 80–100 palabras coherente y comprensible"
+    nivel_minimo: >
+      Produce un texto de al menos 60 palabras con información de al menos tres bloques temáticos,
+      con errores ortográficos o gramaticales que no impiden la comprensión global.
+    nivel_optimo: >
+      Produce un texto de 80–100 palabras con información de cinco o más bloques, con conectores
+      básicos (y, pero, también, porque), ortografía generalmente correcta y estructura coherente.
+
+  - id: A1-CR-034
+    descripcion: "El estudiante demuestra capacidad de interacción básica respondiendo preguntas de seguimiento en español"
+    nivel_minimo: >
+      Comprende al menos tres de las cinco preguntas de seguimiento y produce respuestas mínimamente
+      comprensibles, aunque con ayuda ocasional del agente para reformular.
+    nivel_optimo: >
+      Comprende las cinco preguntas de seguimiento sin necesidad de repetición y produce respuestas
+      coherentes y relevantes, manteniendo el intercambio de forma autónoma.
+
+notas_pedagogicas: >
+  Esta unidad es la evaluación sumativa del nivel A1 y debe gestionarse de forma diferente a las
+  unidades de contenido. El objetivo principal es observar, medir y proporcionar retroalimentación
+  comprensiva sobre el nivel alcanzado.
+
+  La conversación libre de ACT03 es la actividad más valiosa desde el punto de vista diagnóstico:
+  permite identificar qué estructuras y vocabulario el estudiante ha automatizado y cuáles todavía
+  requieren atención consciente. Los errores más frecuentes deben documentarse en el informe de fin
+  de nivel y convertirse en los primeros objetivos del nivel A2.
+
+  La evaluación oral sumativa (3 minutos de presentación autónoma) puede ser estresante para el
+  estudiante. Es importante encuadrarla como una celebración del aprendizaje: el estudiante no podía
+  decir nada al empezar el nivel A1 y ahora puede hablar durante 3 minutos sobre su vida en español.
+
+  Las rúbricas de evaluación están en 05_evaluation/rubrics_A1.md. Esta unidad referencia la Rúbrica 6
+  (tarea integradora oral) y la Rúbrica 3 (texto escrito breve). No se crean rúbricas nuevas.
+
+  El agente de IA debe comportarse en ACT04 como evaluador neutro: no proporcionar ayudas lingüísticas
+  ni reformulaciones durante la evaluación oral, solo registrar los errores para el feedback posterior.
+
+perfil_aprendiz:
+  motivacion_principal:
+    - "Completar el nivel: la satisfacción de haber completado A1 y poder demostrarlo con una producción concreta"
+    - "Progresión al nivel A2: necesita evaluación clara de su nivel para decidir si está listo para continuar"
+    - "Uso real de la lengua: la presentación autobiográfica puede reutilizarse en situaciones reales"
+  dificultades_esperadas:
+    - "Ansiedad por la evaluación: el formato de presentación libre genera más estrés que la práctica habitual"
+    - "Interferencias entre estructuras: confusión hay/estar, ser/estar, saber/poder bajo presión comunicativa"
+    - "Organización del discurso: producir 3 minutos de habla coherente y variada requiere planificación interna"
+  adaptaciones_posibles:
+    - "Alta ansiedad evaluativa: permitir una ronda de práctica de la presentación oral (cronometrada, sin evaluar) antes de la evaluación sumativa"
+    - "Objetivos específicos (solo viajes, solo trabajo): valorar más los bloques temáticos relevantes en el feedback de fin de nivel"
+    - "Continuación al A2: proporcionar informe detallado de puntos fuertes y de mejora para orientar el inicio del siguiente nivel"
+
+estado: "revisado"

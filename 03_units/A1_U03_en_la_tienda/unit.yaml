@@ -1,0 +1,248 @@
+id: A1_U03
+titulo: "En la tienda"
+nivel: A1
+numero_unidad: 3
+
+tema_central: >
+  El estudiante aprende a completar una compra de artículos básicos de ropa y accesorios
+  en una tienda hispanohablante: pedir artículos, preguntar el precio, seleccionar talla
+  o color, comparar opciones simples y pagar. La situación comunicativa central es ir de
+  compras a una tienda de ropa con una lista de artículos específicos.
+
+duracion_estimada: "4–5 horas de práctica activa"
+
+unidades_prerequisito:
+  - A1_U01
+
+funciones_comunicativas:
+  - "Pedir artículos en una tienda: Busco..., Necesito..., ¿Tiene...?"
+  - "Preguntar el precio: ¿Cuánto cuesta? / ¿Cuánto cuestan?"
+  - "Pedir talla o tamaño: ¿Lo tiene en la talla M? / ¿Me lo puede dar en el número 40?"
+  - "Comparar opciones básicas: Prefiero el azul / ¿Tiene algo más barato?"
+  - "Pagar y cerrar la transacción: Me lo llevo / ¿Puedo pagar con tarjeta?"
+
+vocabulario_clave:
+  - campo: "Ropa y accesorios"
+    terminos:
+      - "la camiseta"
+      - "la camisa"
+      - "los pantalones"
+      - "el vestido"
+      - "la falda"
+      - "el abrigo"
+      - "la chaqueta"
+      - "los zapatos"
+      - "las zapatillas"
+      - "el bolso"
+      - "el cinturón"
+      - "los calcetines"
+  - campo: "Colores"
+    terminos:
+      - "rojo/roja"
+      - "azul"
+      - "verde"
+      - "amarillo/amarilla"
+      - "blanco/blanca"
+      - "negro/negra"
+      - "gris"
+      - "marrón"
+      - "naranja"
+  - campo: "Tallas y tamaños"
+    terminos:
+      - "la talla (S, M, L, XL)"
+      - "el número (de zapato)"
+      - "pequeño/pequeña"
+      - "mediano/mediana"
+      - "grande"
+  - campo: "Números y precios"
+    terminos:
+      - "veintiuno a noventa y nueve"
+      - "cien, doscientos, quinientos, mil"
+      - "el euro"
+      - "cuesta / cuestan"
+      - "barato/a"
+      - "caro/a"
+      - "la rebaja / la oferta"
+  - campo: "Expresiones de compraventa"
+    terminos:
+      - "¿En qué puedo ayudarle?"
+      - "Solo estoy mirando."
+      - "Me lo/la llevo."
+      - "¿Tiene algo más barato?"
+      - "el probador"
+      - "la caja"
+      - "el cambio"
+
+contenido_gramatical:
+  - tipo: "nuevo"
+    descripcion: "Verbos regulares -AR: buscar, necesitar, comprar, pagar (presente, todas las personas)"
+  - tipo: "nuevo"
+    descripcion: "Concordancia adjetivo-sustantivo en género y número: el vestido rojo, las zapatillas blancas"
+  - tipo: "nuevo"
+    descripcion: "Interrogativo ¿Cuánto cuesta/cuestan?: singular vs. plural según el referente"
+  - tipo: "nuevo"
+    descripcion: "Pronombres de objeto directo en frases fijas: Me lo llevo, ¿Lo tiene en azul?"
+  - tipo: "nuevo"
+    descripcion: "Números compuestos 21–1000 y concordancia en precios: doscientos euros, veintiún euros"
+  - tipo: "reciclado"
+    descripcion: "Verbo querer para pedir: Quiero esta camiseta en talla M (de A1_U02)"
+  - tipo: "reciclado"
+    descripcion: "Artículos definidos e indefinidos con sustantivos de ropa (de A1_U02)"
+  - tipo: "contraste_ingles"
+    descripcion: "Los adjetivos de color concuerdan con el sustantivo (camisa roja, zapatos rojos); en inglés son invariables (red shirt, red shoes)"
+
+contenido_fonetico:
+  - "Diptongos ie/ue en verbos irregulares: quiero [ˈkjeɾo], puedo [ˈpweðo] — núcleo tónico en el diptongo"
+  - "Acento en números compuestos: veintiún [βejnˈtjun], doscientos [dosˈθjentos]"
+  - "Hiato vs. diptongo: feo (fe-o, dos sílabas) vs. bueno (bue-no, diptongo)"
+  - "El sonido /x/ (j/ge/gi) en vocabulario de tienda: caja, tarjeta, rojo — fricativa velar sorda"
+
+habilidades_objetivo:
+  - A1-SK-EO-008
+  - A1-SK-EO-005
+  - A1-SK-CO-007
+  - A1-SK-CE-003
+  - A1-SK-IO-002
+  - A1-SK-EE-003
+
+declaraciones_puedo_hacer:
+  - "Puedo entrar en una tienda, saludar al dependiente y decirle qué estoy buscando."
+  - "Puedo preguntar el precio de un artículo y entender la respuesta numérica."
+  - "Puedo pedir una talla o color concreto y decir si prefiero una opción u otra."
+  - "Puedo decir y entender precios en euros usando los números hasta mil."
+  - "Puedo completar una compra: elegir el artículo, preguntar el precio y pagar."
+
+contenido_cultural:
+  nota: >
+    Las tiendas de ropa en el mundo hispanohablante tienen convenciones de servicio diferentes
+    a las anglófonas. Los dependientes suelen saludar activamente al cliente al entrar y preguntar
+    si pueden ayudar. 'Solo estoy mirando, gracias' es perfectamente aceptable. Los probadores
+    pueden requerir pedir permiso para usarlos.
+  variacion_regional: >
+    Léxico variable: jersey/suéter (España) = suéter (México) = chompa (Perú) = pulóver (Argentina).
+    Zapatillas (España) = tenis (México, Colombia) = championes (Uruguay). Esta variación léxica
+    es una oportunidad para explorar la riqueza del español, no un obstáculo.
+  contraste_cultural: >
+    En mercados informales (tianguis México, ferias Argentina, mercadillos España) el regateo
+    es una práctica cultural aceptada e incluso esperada. En tiendas con precio fijo (cadenas
+    comerciales) regatear puede resultar inapropiado. El estudiante debe conocer esta distinción.
+
+actividades:
+  - id: A1_U03_ACT01
+    tipo: "input"
+    descripcion: >
+      El estudiante escucha (o lee) tres diálogos breves en una tienda de ropa: (a) cliente busca
+      camiseta en talla concreta, (b) clienta pregunta precios y elige la opción más barata,
+      (c) cliente paga con tarjeta y recibe ticket. Identifica artículo, talla/color y precio.
+      Luego lee carteles de oferta y responde preguntas de comprensión.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-CO-007
+      - A1-SK-CE-003
+
+  - id: A1_U03_ACT02
+    tipo: "output_guiado"
+    descripcion: >
+      El estudiante recibe una lista de tres artículos con características (tipo, color, talla)
+      y escribe la frase para pedirlos: 'Busco una camiseta azul en talla M'. Luego completa
+      un diálogo de tienda con espacios en blanco usando las estructuras aprendidas: preguntar
+      precio, pedir talla alternativa, aceptar o rechazar.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-008
+      - A1-SK-EE-003
+
+  - id: A1_U03_ACT03
+    tipo: "practica"
+    descripcion: >
+      El agente actúa como dependiente de una tienda de ropa. El estudiante pide los artículos
+      de una lista ficticia. El agente informa de stock, precios y tallas, e introduce variaciones:
+      artículo agotado en el color pedido, precio más alto de lo esperado, oferta disponible.
+      El estudiante reacciona usando el vocabulario de la unidad. Retroalimentación al final.
+    duracion_estimada: "30–35 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-008
+      - A1-SK-IO-002
+      - A1-SK-CO-007
+
+  - id: A1_U03_ACT04
+    tipo: "aplicacion"
+    descripcion: >
+      El estudiante compra tres artículos específicos en una tienda simulada sin apoyo externo.
+      El agente actúa como dependiente. El estudiante debe: (1) entrar y saludar, (2) pedir cada
+      artículo con nombre, color y talla, (3) preguntar el precio de cada uno, (4) elegir entre
+      dos opciones, (5) pagar indicando efectivo o tarjeta. Sin pistas gramaticales durante la
+      tarea. Retroalimentación detallada al final.
+    duracion_estimada: "25–30 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-008
+      - A1-SK-EO-005
+      - A1-SK-IO-002
+      - A1-SK-CE-003
+      - A1-SK-EE-003
+
+recursos_recomendados:
+  - "Aula Internacional Nueva Edición 1 (A1), Editorial Difusión — unidad sobre ir de compras"
+  - "ELE Actual A1, SM — sección de vocabulario de ropa y complementos"
+  - "DRAE en línea: para confirmar el género de sustantivos de ropa"
+  - "Catálogos en línea de tiendas hispanohablantes (Zara, El Corte Inglés, Falabella): input auténtico"
+  - "Español en marcha 1, SGEL — ejercicios de números y precios"
+
+criterios_evaluacion:
+  - id: A1-CR-008
+    descripcion: "El estudiante pide un artículo de ropa especificando tipo, color y talla comprensiblemente"
+    nivel_minimo: >
+      Comunica el artículo y al menos una característica (color o talla) con vocabulario
+      comprensible, aunque la concordancia de género o número sea incorrecta.
+    nivel_optimo: >
+      Pide el artículo con tipo, color y talla correctamente especificados, usando concordancia
+      de género y número de forma consistente en todos los adjetivos.
+
+  - id: A1-CR-009
+    descripcion: "El estudiante pregunta el precio de un artículo y comprende la respuesta numérica"
+    nivel_minimo: >
+      Formula la pregunta de precio de forma reconocible (¿Cuánto cuesta?) y comprende
+      una cifra de hasta tres dígitos pronunciada con claridad.
+    nivel_optimo: >
+      Pregunta el precio, comprende la respuesta sin repetición y puede comparar dos precios
+      indicando cuál es más caro o más barato.
+
+  - id: A1-CR-010
+    descripcion: "El estudiante completa una transacción de compra desde la entrada hasta el pago"
+    nivel_minimo: >
+      Completa al menos tres de las cinco fases de la compra (saludar, pedir artículo,
+      preguntar precio, elegir, pagar) con interrupciones mínimas.
+    nivel_optimo: >
+      Completa la transacción completa con fluidez, maneja una complicación (artículo agotado,
+      precio más alto) y cierra la compra adecuadamente.
+
+notas_pedagogicas: >
+  El contexto de la tienda combina vocabulario nuevo (ropa, colores, tallas) con estructuras
+  ya conocidas (números, querer, pedir), lo que reduce la carga cognitiva nueva y permite
+  centrar la atención en la concordancia adjetivo-sustantivo.
+
+  La concordancia de género y número en adjetivos de color es uno de los errores más persistentes
+  del estudiante anglófono porque en inglés los adjetivos son invariables. Usar ejemplos visuales
+  (fotos de ropa etiquetada) en lugar de paradigmas abstractos.
+
+  Los números grandes (doscientos, quinientos, novecientos) tienen formas irregulares que conviene
+  presentar en grupos contrastivos. El error más frecuente es "doscentos" por interferencia del inglés.
+
+  El agente puede simular un dependiente con ritmo de habla moderadamente natural: el estudiante
+  ya tiene una base en U01 y puede tolerar mayor velocidad que en la primera unidad.
+
+perfil_aprendiz:
+  motivacion_principal:
+    - "Viajes y turismo: ir de compras es una de las primeras situaciones reales del viajero"
+    - "Vida cotidiana: en ciudades con comercios de habla hispana, habilidad de aplicación inmediata"
+    - "Interés por la moda y productos locales: la tienda como ventana a la cultura de consumo"
+  dificultades_esperadas:
+    - "Concordancia adjetival: el estudiante dirá 'zapatos azul' en lugar de 'zapatos azules'"
+    - "Números compuestos grandes: la lógica de los cientos difiere del inglés (doscientos vs. two hundred)"
+    - "Pronombres de objeto directo en fórmulas fijas: 'Me lo llevo' — referencia pronominal al género del artículo"
+  adaptaciones_posibles:
+    - "Alta ansiedad en compras reales: comenzar con más comprensión antes de exigir producción"
+    - "Conocimiento de lenguas romances: acelerar concordancia y enfocarse en variación léxica regional"
+    - "Viaje inminente: personalizar vocabulario según el tipo de tienda más necesario"
+
+estado: "revisado"

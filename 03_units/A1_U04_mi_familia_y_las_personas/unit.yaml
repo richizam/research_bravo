@@ -1,0 +1,231 @@
+id: A1_U04
+titulo: "Mi familia y las personas que conozco"
+nivel: A1
+numero_unidad: 4
+
+tema_central: >
+  El estudiante aprende a hablar de su familia y de las personas de su entorno: presentar
+  a miembros de la familia indicando nombre, relación, edad y descripción física. La situación
+  comunicativa central es enseñar una foto familiar o describir a personas importantes de la
+  propia vida a un interlocutor que no las conoce.
+
+duracion_estimada: "4–5 horas de práctica activa"
+
+unidades_prerequisito:
+  - A1_U01
+
+funciones_comunicativas:
+  - "Describir relaciones familiares: Mi madre se llama Ana. Tengo dos hermanos."
+  - "Describir el aspecto físico de una persona: Es alto, moreno y tiene los ojos azules."
+  - "Hablar de la edad: Mi abuela tiene ochenta y dos años."
+  - "Presentar a alguien a un tercero: Te presento a mi hermana. Se llama Lucía."
+  - "Hablar del estado civil: Mis padres están casados. Mi tía es divorciada."
+
+vocabulario_clave:
+  - campo: "Miembros de la familia"
+    terminos:
+      - "el padre / la madre"
+      - "el hermano / la hermana"
+      - "el hijo / la hija"
+      - "el abuelo / la abuela"
+      - "el primo / la prima"
+      - "el tío / la tía"
+      - "el sobrino / la sobrina"
+      - "el marido/esposo / la mujer/esposa"
+      - "la pareja"
+      - "los padres"
+  - campo: "Adjetivos físicos"
+    terminos:
+      - "alto/a, bajo/a"
+      - "delgado/a, gordo/a"
+      - "joven, mayor"
+      - "rubio/a, moreno/a, pelirrojo/a, canoso/a"
+      - "guapo/a, simpático/a, antipático/a, serio/a"
+  - campo: "Estado civil"
+    terminos:
+      - "casado/a"
+      - "soltero/a"
+      - "divorciado/a"
+      - "viudo/a"
+      - "separado/a"
+  - campo: "Expresiones para describir y presentar"
+    terminos:
+      - "Te presento a... / Este es mi... / Esta es mi..."
+      - "Tiene [número] años."
+      - "Lleva gafas."
+      - "muy + adjetivo: muy alto, muy simpático"
+      - "Se parece a su madre."
+
+contenido_gramatical:
+  - tipo: "nuevo"
+    descripcion: "Verbo tener (presente, todas las personas): tengo, tienes, tiene, tenemos, tenéis, tienen — para edad y relaciones"
+  - tipo: "nuevo"
+    descripcion: "Adjetivos posesivos: mi, tu, su, nuestro/a, vuestro/a, su — concordancia con el sustantivo poseído"
+  - tipo: "nuevo"
+    descripcion: "Adjetivos descriptivos físicos: acuerdo en género y número con el sustantivo"
+  - tipo: "nuevo"
+    descripcion: "muy + adjetivo para intensificar: Es muy simpático (contraste con mucho: Tiene mucho trabajo)"
+  - tipo: "reciclado"
+    descripcion: "Verbo ser para características permanentes: Es moreno, Es profesora (de A1_U01)"
+  - tipo: "reciclado"
+    descripcion: "Pronombres personales sujeto (de A1_U01)"
+  - tipo: "contraste_ingles"
+    descripcion: "Los posesivos de 3ª persona 'su/sus' son ambiguos (his/her/your-usted); nuestro/nuestra cambia según el género del sustantivo, a diferencia de 'our' invariable en inglés"
+
+contenido_fonetico:
+  - "Pronunciación de ll y y: en la mayoría de variedades contemporáneas ambas = /ʝ/ (yeísmo); diferente a la /l/ lateral"
+  - "El sonido ñ /ɲ/ — palatal nasal sin equivalente en inglés: España, niño, año, señor"
+  - "Acento en adjetivos descriptivos: sim-PÁ-ti-co, an-ti-PÁ-ti-co — identificar la sílaba tónica"
+  - "Cognados con distinto acento: fa-MI-lia [fa'milja] vs. 'family' ['fæmɪli] — acento en la segunda sílaba en español"
+
+habilidades_objetivo:
+  - A1-SK-EO-009
+  - A1-SK-EO-003
+  - A1-SK-CO-002
+  - A1-SK-CE-004
+  - A1-SK-EE-004
+
+declaraciones_puedo_hacer:
+  - "Puedo presentar a los miembros principales de mi familia indicando su nombre, relación conmigo y edad."
+  - "Puedo describir el aspecto físico de una persona usando los adjetivos principales con concordancia correcta."
+  - "Puedo hablar del estado civil de las personas de mi entorno."
+  - "Puedo presentar a alguien a un tercero usando las fórmulas de presentación apropiadas."
+  - "Puedo escribir una descripción breve de tres miembros de mi familia."
+
+contenido_cultural:
+  nota: >
+    En las culturas hispanohablantes, la familia tiene un rol central en la vida social. Hablar
+    de la familia con relativa rapidez al conocer a alguien es habitual; preguntar '¿Tienes familia
+    aquí?' o '¿Estás casado/a?' en una conversación informal no se considera intromisión. El concepto
+    de familia extendida (abuelos, tíos y primos como parte activa de la vida familiar cotidiana) es
+    más prominente en la mayoría de culturas hispanohablantes que en la anglófona.
+  variacion_regional: >
+    El uso de don/doña + nombre de pila para referirse con respeto a personas mayores es habitual en
+    muchos países latinoamericanos (Colombia, México, Perú) pero ausente en el español peninsular
+    actual. El padrino/madrina tiene peso social mucho mayor en culturas hispanas: puede actuar como
+    mentor, figura de apoyo económico o referencia social a lo largo de toda la vida.
+  contraste_cultural: >
+    En la cultura anglófona, 'family' suele referirse al núcleo inmediato (padres e hijos). En
+    español, familia incluye habitualmente a abuelos, tíos y primos. Las reuniones familiares
+    tienden a ser de mayor tamaño y duración que el equivalente anglosajón.
+
+actividades:
+  - id: A1_U04_ACT01
+    tipo: "input"
+    descripcion: >
+      El estudiante escucha (o lee) el monólogo de una persona que describe a su familia a partir
+      de una foto imaginaria: seis personas con nombre, edad, relación y uno o dos rasgos físicos.
+      Completa una tabla con la información y responde preguntas de comprensión. En una segunda
+      parte, lee una descripción breve de una persona y determina qué información se da y cuál falta.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-CO-002
+      - A1-SK-CE-004
+
+  - id: A1_U04_ACT02
+    tipo: "output_guiado"
+    descripcion: >
+      El estudiante recibe un árbol genealógico ficticio con nombres y edades. Completa frases
+      con los adjetivos posesivos correctos: 'El abuelo de Ana se llama ___. Su abuelo tiene ___
+      años.' Luego elige tres personas y escribe frases de descripción física con concordancia
+      correcta. El agente verifica concordancia de adjetivos y posesivos.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-009
+      - A1-SK-EE-004
+
+  - id: A1_U04_ACT03
+    tipo: "practica"
+    descripcion: >
+      El agente pregunta al estudiante sobre los miembros de su familia real o de una familia
+      ficticia proporcionada, cubriendo nombre, edad, relación, aspecto físico y estado civil.
+      El estudiante responde en frases completas. En una segunda ronda, el agente describe a
+      una persona ficticia y el estudiante hace preguntas para completar la información que falta.
+      Retroalimentación sobre concordancia adjetival y posesivos.
+    duracion_estimada: "30–35 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-009
+      - A1-SK-EO-003
+      - A1-SK-CO-002
+
+  - id: A1_U04_ACT04
+    tipo: "aplicacion"
+    descripcion: >
+      El estudiante presenta a tres miembros de su familia al agente (que actúa como amigo nuevo).
+      La presentación debe incluir por cada persona: (1) nombre y relación, (2) edad, (3) profesión,
+      (4) descripción física con al menos dos adjetivos, (5) estado civil o dato personal relevante.
+      Sin apoyo escrito. Después el agente hace tres preguntas de seguimiento. Retroalimentación
+      al final.
+    duracion_estimada: "25–30 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-009
+      - A1-SK-EO-003
+      - A1-SK-CO-002
+      - A1-SK-EE-004
+
+recursos_recomendados:
+  - "Aula Internacional Nueva Edición 1 (A1), Editorial Difusión — unidad sobre la familia"
+  - "ELE Actual A1, SM — sección de vocabulario de familia y descripción física"
+  - "DRAE en línea: para consultar el género de sustantivos de parentesco"
+  - "Gramática básica del estudiante de español, Coste et al., Difusión — sección: adjetivos posesivos"
+  - "Corpus del Español (Mark Davies): ejemplos naturales de descripciones de personas"
+
+criterios_evaluacion:
+  - id: A1-CR-011
+    descripcion: "El estudiante presenta a un mínimo de tres personas de su familia con nombre, relación y edad comprensiblemente"
+    nivel_minimo: >
+      Menciona el nombre y la relación de tres personas con vocabulario comprensible, aunque
+      los posesivos sean incorrectos o la estructura sea aproximada.
+    nivel_optimo: >
+      Presenta a tres personas con nombre, relación, edad y al menos un rasgo adicional (profesión
+      o estado civil), usando posesivos y concordancia con consistencia.
+
+  - id: A1-CR-012
+    descripcion: "El estudiante describe el aspecto físico de una persona usando al menos tres adjetivos con concordancia correcta"
+    nivel_minimo: >
+      Menciona al menos dos adjetivos físicos reconocibles, aunque con errores de concordancia
+      de género (p. ej. 'Es alto' para describir a una mujer).
+    nivel_optimo: >
+      Usa tres o más adjetivos con concordancia correcta de género y número, combinados en
+      frases naturales: 'Es una mujer alta, morena y muy simpática.'
+
+  - id: A1-CR-013
+    descripcion: "El estudiante usa los adjetivos posesivos correctamente para indicar relaciones familiares"
+    nivel_minimo: >
+      Usa mi/tu/su de forma consistente aunque cometa errores ocasionales en los posesivos de
+      primera o segunda persona del plural (nuestro/vuestro).
+    nivel_optimo: >
+      Usa todos los posesivos con la concordancia correcta, incluyendo nuestro/nuestra según
+      el género del sustantivo poseído.
+
+notas_pedagogicas: >
+  Esta unidad presenta dos retos gramaticales que se refuerzan mutuamente: los adjetivos posesivos
+  y la concordancia de adjetivos descriptivos. Trabajar primero los posesivos de forma aislada
+  (con el nombre propio como referente fijo) y luego combinarlos con adjetivos de descripción física.
+
+  El error más frecuente con los posesivos es usar 'su' como forma por defecto. El agente debe
+  detectar estos errores y corregirlos con naturalidad, sin interrumpir el flujo comunicativo
+  durante la tarea libre.
+
+  El vocabulario de parentesco no es perfectamente transparente desde el inglés: 'hermano/hermana'
+  se confunde inicialmente; algunos términos como 'cuñado/a' (brother/sister-in-law) pueden aparecer
+  en práctica libre aunque no sean el foco de la unidad.
+
+  La actividad de la foto familiar (ACT04) es especialmente motivadora cuando el estudiante habla
+  de su familia real. Ofrecer siempre la alternativa de una familia ficticia para respetar la privacidad.
+
+perfil_aprendiz:
+  motivacion_principal:
+    - "Relaciones sociales: hablar de la familia es una de las primeras necesidades en conversación informal"
+    - "Familia hispanohablante: estudiante con pareja, amigos o colegas hispanos — aplicación inmediata"
+    - "Curiosidad cultural: la familia como eje social hispano y sus diferencias con la propia cultura"
+  dificultades_esperadas:
+    - "Género en sustantivos de parentesco: primo/prima, sobrino/sobrina — algunos tienen forma única en inglés (cousin)"
+    - "Posesivos de 3ª persona: 'su madre' es ambiguo (de él/de ella/de usted) — se resuelve con contexto"
+    - "El adjetivo mayor es invariable en género (el abuelo mayor, la abuela mayor) — contradice la regla general"
+  adaptaciones_posibles:
+    - "Familias no tradicionales: ofrecer vocabulario adicional (madrastra, padrastro, hermanastro/a) como extensión optativa"
+    - "Estudiantes con alta privacidad: permitir uso de familia ficticia en la tarea final sin penalización"
+    - "Interés genealógico: ampliar el árbol para incluir bisabuelos y familia política como extensión"
+
+estado: "revisado"

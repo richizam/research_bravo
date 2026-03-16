@@ -1,0 +1,272 @@
+id: A1_U02
+titulo: "Pedir comida en un restaurante"
+nivel: A1
+numero_unidad: 2
+
+tema_central: >
+  El estudiante aprende a manejarse de forma autónoma en un restaurante hispanohablante:
+  entender un menú sencillo, hacer un pedido completo, pedir la cuenta y manejar situaciones
+  básicas como confirmación de pedido y restricciones alimentarias simples.
+  La situación comunicativa central es la visita a un restaurante con menú del día.
+
+duracion_estimada: "4–5 horas de práctica activa"
+
+unidades_prerequisito:
+  - A1_U01
+
+funciones_comunicativas:
+  - "Leer y entender un menú de restaurante sencillo"
+  - "Hacer un pedido completo de comida y bebida"
+  - "Confirmar o modificar un pedido"
+  - "Preguntar por ingredientes o avisar de una alergia o preferencia básica"
+  - "Pedir la cuenta y entender el importe total"
+  - "Reaccionar ante la comida con expresiones de valoración básica"
+
+vocabulario_clave:
+  - campo: "Estructura del menú"
+    terminos:
+      - "el menú del día"
+      - "la carta"
+      - "los primeros platos"
+      - "los segundos platos"
+      - "el postre"
+      - "las bebidas"
+      - "la entrada"
+      - "el plato principal"
+  - campo: "Platos frecuentes"
+    terminos:
+      - "la ensalada"
+      - "la sopa"
+      - "el gazpacho"
+      - "la paella"
+      - "la tortilla española"
+      - "el filete"
+      - "el pollo asado"
+      - "el pescado (la merluza, el salmón)"
+      - "las lentejas"
+      - "los macarrones"
+  - campo: "Postres"
+    terminos:
+      - "el flan"
+      - "el helado"
+      - "la fruta"
+      - "la tarta"
+      - "el yogur"
+  - campo: "Bebidas"
+    terminos:
+      - "el agua con gas / sin gas"
+      - "el vino tinto / blanco / rosado"
+      - "la cerveza"
+      - "el refresco"
+      - "el zumo de naranja / de manzana"
+      - "el café"
+      - "la infusión"
+  - campo: "Fórmulas de pedido y servicio"
+    terminos:
+      - "¿Qué van a tomar? / ¿Qué desean?"
+      - "Para mí... / Yo quiero... / ¿Me pone...? / ¿Me trae...?"
+      - "¿Y de segundo? / ¿Y para beber?"
+      - "¿Tiene(n) mesa para dos personas?"
+      - "¿Nos puede traer la carta, por favor?"
+  - campo: "Fórmulas para la cuenta"
+    terminos:
+      - "La cuenta, por favor."
+      - "¿Nos cobra?"
+      - "¿Está incluido el servicio?"
+      - "¿Puedo pagar con tarjeta?"
+  - campo: "Restricciones alimentarias"
+    terminos:
+      - "Soy alérgico/a al marisco / a los frutos secos / al gluten."
+      - "Soy vegetariano/a / vegano/a."
+      - "¿Lleva...? / Sin [ingrediente], por favor."
+  - campo: "Expresiones de valoración"
+    terminos:
+      - "Está muy bueno/a."
+      - "Está riquísimo/a."
+      - "¡Qué rico!"
+      - "Está un poco frío/a."
+      - "Está salado/a."
+
+contenido_gramatical:
+  - tipo: "nuevo"
+    descripcion: "Verbo querer (presente irregular): quiero, quieres, quiere — uso para pedir"
+  - tipo: "nuevo"
+    descripcion: "Verbo poner en fórmula de pedido: '¿Me pone...?' — registro de restaurante, España"
+  - tipo: "nuevo"
+    descripcion: "Verbo traer: '¿Me trae...?' / 'Tráigame...' — para pedir cosas durante la comida"
+  - tipo: "nuevo"
+    descripcion: "Artículo definido e indefinido con nombres de comida: el agua, una ensalada, los macarrones"
+  - tipo: "nuevo"
+    descripcion: "Concordancia nominal: el pollo asado (m.sg.), la sopa caliente (f.sg.), los platos fríos (m.pl.)"
+  - tipo: "nuevo"
+    descripcion: "Verbo estar con adjetivos de estado/valoración: está bueno, está frío, está salado"
+  - tipo: "reciclado"
+    descripcion: "Verbo ser para identificación: 'El postre es el flan.'"
+  - tipo: "nuevo"
+    descripcion: "Uso de para en pedidos: 'Para mí, la ensalada.'"
+  - tipo: "nuevo"
+    descripcion: "El agua: sustantivo femenino que usa el artículo masculino en singular para evitar hiato"
+
+contenido_fonetico:
+  - "Sílaba tónica en vocabulario de restaurante: gáz-pa-cho, en-sa-lá-da, ma-ca-ró-nes, ca-ma-ré-ro"
+  - "Distinción v/b: vino y bebida suenan igual en español estándar (/b/)"
+  - "La c y la z: pronunciación en España /θ/ (cerveza [θer'βeθa]) vs. América Latina /s/ (cerveza [ser'βesa])"
+  - "Entonación de petición cortés: '¿Me pone un café?' — curva ascendente-descendente suave"
+
+habilidades_objetivo:
+  - A1-SK-006
+  - A1-SK-007
+  - A1-SK-008
+  - A1-SK-009
+  - A1-SK-016
+  - A1-SK-001
+
+declaraciones_puedo_hacer:
+  - "Puedo leer un menú de restaurante sencillo y entender las secciones y los platos principales."
+  - "Puedo hacer un pedido completo de primer plato, segundo plato, postre y bebida."
+  - "Puedo pedir la cuenta y preguntar si se puede pagar con tarjeta."
+  - "Puedo indicar que soy alérgico/a a un alimento o que soy vegetariano/a."
+  - "Puedo expresar si la comida me parece buena o si hay algún problema básico con el plato."
+
+contenido_cultural:
+  nota: >
+    El restaurante hispanohablante sigue una estructura de comida diferente a la de muchos países
+    anglófonos. El menú del día (especialmente en España) es un menú de precio fijo que incluye
+    primer plato, segundo plato, postre, pan y bebida, disponible principalmente al mediodía.
+    Entender esta estructura evita malentendidos al pedir. En muchos países latinoamericanos,
+    el equivalente se llama menú ejecutivo o corriente.
+  variacion_regional: >
+    Vocabulario para el personal de servicio: camarero/camarera (España), mesero/mesera (México,
+    Colombia), mozo/moza (Argentina, Uruguay), garzón/garzona (Chile).
+    Para llamar al camarero: '¡Oiga!' o '¡Perdona!' (España), '¡Joven!' o '¡Señorita!' (México),
+    o simplemente levantar la mano en muchos países. La cerveza se pide como 'una caña' (España),
+    'una chela' (México coloquial) o 'una birra' (Argentina).
+  contraste_cultural: >
+    En la cultura anglófona, el camarero trae la cuenta proactivamente o al menor indicio del
+    cliente. En España y América Latina, el camarero NO trae la cuenta sin que se le pida
+    explícitamente: quedarse sentado no genera la cuenta automáticamente. La propina: no obligatoria
+    en España (aunque se extiende el hábito); 10–15% habitual en México y muchos países
+    latinoamericanos.
+
+actividades:
+  - id: A1_U02_ACT01
+    tipo: "input"
+    descripcion: >
+      El estudiante recibe un menú del día de un restaurante español con cuatro secciones y
+      precios en euros. Lee el menú y responde preguntas de comprensión léxica. Luego escucha
+      (o lee) un diálogo completo de dos clientes desde la llegada hasta el pago, y responde:
+      ¿Qué pidió el primer cliente? ¿Y el segundo? ¿Cuánto pagaron?
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-008
+      - A1-SK-009
+
+  - id: A1_U02_ACT02
+    tipo: "output_guiado"
+    descripcion: >
+      El estudiante construye un pedido completo eligiendo un plato de cada sección del menú y
+      escribiendo las frases de pedido con las estructuras aprendidas: 'Para mí...', 'De primero
+      quiero...', '¿Me pone...?'. Luego transforma el mismo pedido usando distintas fórmulas.
+      El agente verifica la corrección gramatical.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-006
+      - A1-SK-008
+
+  - id: A1_U02_ACT03
+    tipo: "practica"
+    descripcion: >
+      El agente actúa como camarero y el estudiante como cliente. El agente guía el intercambio
+      con preguntas estándar. En una segunda ronda introduce complicaciones: un plato se ha
+      terminado, el camarero pregunta preferencias de cocción, etc. El agente proporciona
+      retroalimentación sobre la corrección de los pedidos.
+    duracion_estimada: "30–35 minutos"
+    habilidades_trabajadas:
+      - A1-SK-006
+      - A1-SK-007
+      - A1-SK-016
+
+  - id: A1_U02_ACT04
+    tipo: "aplicacion"
+    descripcion: >
+      El estudiante realiza una visita completa al restaurante sin apoyos en cinco fases:
+      (1) llega y pide mesa, (2) pide la carta y pregunta por el menú del día, (3) hace el
+      pedido completo indicando una restricción alimentaria, (4) comenta algo sobre la comida
+      cuando llega, (5) pide la cuenta y pregunta por la forma de pago. No hay menú de apoyo
+      visible. Retroalimentación al final.
+    duracion_estimada: "25–30 minutos"
+    habilidades_trabajadas:
+      - A1-SK-006
+      - A1-SK-007
+      - A1-SK-008
+      - A1-SK-009
+      - A1-SK-001
+
+recursos_recomendados:
+  - "Aula Internacional Nueva Edición 1 (A1), Editorial Difusión — unidad sobre restaurantes y comida"
+  - "ELE Actual A1, SM — sección de vocabulario de alimentos y bebidas"
+  - "DRAE en línea: para confirmar el género de sustantivos alimentarios"
+  - "Menús reales de restaurantes hispanohablantes como input auténtico"
+  - "Glosario bilingüe de cocina española y latinoamericana (diversas ediciones académicas)"
+
+criterios_evaluacion:
+  - id: A1-CR-005
+    descripcion: "El estudiante realiza un pedido completo (primer plato, segundo, postre y bebida) comprensible"
+    nivel_minimo: >
+      Pide al menos dos platos con la estructura correcta, con errores de pronunciación o
+      concordancia que no impidan la comprensión.
+    nivel_optimo: >
+      Pide el menú completo con fluidez, usa fórmulas de pedido variadas y adapta el lenguaje
+      cuando el camarero hace preguntas de seguimiento.
+
+  - id: A1-CR-006
+    descripcion: "El estudiante pide la cuenta y pregunta por la forma de pago"
+    nivel_minimo: >
+      Produce 'La cuenta, por favor' o equivalente en el momento apropiado.
+    nivel_optimo: >
+      Pide la cuenta, pregunta si está incluida la propina o si puede pagar con tarjeta,
+      y responde a la respuesta del camarero.
+
+  - id: A1-CR-007
+    descripcion: "El estudiante comunica una restricción alimentaria básica"
+    nivel_minimo: >
+      Comunica la restricción con vocabulario comprensible, aunque la estructura gramatical
+      sea aproximada (ej. 'Yo alérgico marisco').
+    nivel_optimo: >
+      Comunica la restricción de forma gramaticalmente correcta ('Soy alérgico/a al marisco')
+      y pregunta por los ingredientes si corresponde.
+
+notas_pedagogicas: >
+  El contexto del restaurante es uno de los más motivadores para el estudiante adulto por su
+  aplicabilidad inmediata. Presenta varios desafíos simultáneos:
+
+  1. El género del artículo con el agua (femenino con artículo masculino en singular): introducir
+  con prominencia y humor. 'En español, el agua es femenina aunque use el artículo el.'
+
+  2. Las formas de pedido: '¿Me pone...?' es peninsular; en América Latina se prefiere '¿Me puede
+  traer...?' o 'Quiero...'. Presentar las tres variantes y explicar la variación geográfica.
+
+  3. Vocabulario gastronómico sin traducción directa: aprovechar como oportunidad cultural,
+  no como obstáculo.
+
+  4. La estructura del menú del día: explicar explícitamente que incluye todo (pan, bebida)
+  para evitar malentendidos.
+
+  La actividad de rol (ACT03) es especialmente valiosa: el intercambio de restaurante es
+  predecible y el estudiante puede anticipar las preguntas del camarero.
+
+perfil_aprendiz:
+  motivacion_principal:
+    - "Viajes gastronómicos: visitar España o América Latina requiere esta habilidad desde el día 1"
+    - "Vida cotidiana: en ciudades con alta población hispanohablante, comer en restaurantes es necesidad diaria"
+    - "Cultura culinaria: interés en la cocina española o latinoamericana como motivación cultural"
+  dificultades_esperadas:
+    - "Distinción ser/estar con comida: 'El gazpacho es frío' vs. 'La sopa está fría' — introducción incipiente"
+    - "Vocabulario de platos desconocidos: imposible inferir el significado de gazpacho o tortilla española"
+    - "Velocidad del habla del camarero: en práctica simulada el agente puede ralentizar; en tarea final es más natural"
+  adaptaciones_posibles:
+    - "Estudiantes con restricciones alimentarias reales: usar sus propias restricciones como base de actividad"
+    - "Conocimiento previo de cocina hispana: enriquecer con vocabulario de la variedad regional de interés"
+    - "Baja tolerancia a la ambigüedad: proporcionar glosario visual del menú antes de la actividad de input"
+
+estado: "revisado"

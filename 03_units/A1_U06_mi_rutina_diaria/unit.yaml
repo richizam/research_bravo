@@ -1,0 +1,245 @@
+id: A1_U06
+titulo: "Mi rutina diaria"
+nivel: A1
+numero_unidad: 6
+
+tema_central: >
+  El estudiante aprende a describir su rutina diaria con horarios concretos: qué hace desde
+  que se levanta hasta que se acuesta, a qué hora lo hace, con qué frecuencia y en qué orden.
+  La situación comunicativa central es contar a un conocido nuevo cómo es un día de semana
+  típico en la propia vida.
+
+duracion_estimada: "4–5 horas de práctica activa"
+
+unidades_prerequisito:
+  - A1_U01
+  - A1_U03
+
+funciones_comunicativas:
+  - "Hablar de actividades habituales: Normalmente me levanto a las siete / Los lunes voy al gimnasio"
+  - "Expresar la hora: Son las ocho y media / A las dos y cuarto como con mis compañeros"
+  - "Usar días de la semana: Los martes trabajo desde casa / El fin de semana salgo con amigos"
+  - "Expresar frecuencia: Siempre desayuno en casa / A veces ceno tarde / Nunca llego tarde"
+  - "Hablar de horarios de trabajo y estudio: Empiezo a trabajar a las nueve. Salgo a las seis."
+
+vocabulario_clave:
+  - campo: "Actividades de la rutina"
+    terminos:
+      - "despertarse"
+      - "levantarse"
+      - "ducharse"
+      - "desayunar"
+      - "ir al trabajo / al colegio"
+      - "comer / almorzar"
+      - "volver a casa"
+      - "cenar"
+      - "acostarse"
+      - "dormirse"
+      - "vestirse"
+  - campo: "Días de la semana"
+    terminos:
+      - "lunes, martes, miércoles"
+      - "jueves, viernes"
+      - "sábado, domingo"
+      - "el fin de semana"
+  - campo: "Expresiones de hora"
+    terminos:
+      - "en punto"
+      - "y cuarto"
+      - "y media"
+      - "menos cuarto"
+      - "a mediodía"
+      - "a medianoche"
+      - "por la mañana / por la tarde / por la noche"
+  - campo: "Expresiones de frecuencia"
+    terminos:
+      - "siempre"
+      - "normalmente / generalmente"
+      - "a menudo"
+      - "a veces"
+      - "pocas veces"
+      - "casi nunca"
+      - "nunca"
+  - campo: "Comidas del día"
+    terminos:
+      - "el desayuno"
+      - "el almuerzo / la comida"
+      - "la merienda"
+      - "la cena"
+
+contenido_gramatical:
+  - tipo: "nuevo"
+    descripcion: "Verbos reflexivos: levantarse, ducharse, vestirse, acostarse, despertarse — con pronombres me/te/se/nos/os/se"
+  - tipo: "nuevo"
+    descripcion: "Irregulares en presente: hacer (hago/haces), salir (salgo/sales), volver (o>ue: vuelvo), dormir (o>ue: duermo), empezar (e>ie: empiezo)"
+  - tipo: "nuevo"
+    descripcion: "Expresiones de frecuencia: siempre, normalmente, a veces, nunca — posición en la oración"
+  - tipo: "nuevo"
+    descripcion: "Estructura de hora: a las + hora + fracción (y cuarto, y media, menos cuarto), por la mañana/tarde/noche"
+  - tipo: "reciclado"
+    descripcion: "Verbos regulares -AR/-ER/-IR (de A1_U01, A1_U03)"
+  - tipo: "reciclado"
+    descripcion: "Pronombres sujeto (de A1_U01)"
+  - tipo: "contraste_ingles"
+    descripcion: "Los verbos reflexivos en español (me levanto) no tienen equivalente en inglés (I get up — sin pronombre reflexivo). Los días de la semana se escriben en minúscula y 'los lunes' indica hábito, 'el lunes' indica un día específico"
+
+contenido_fonetico:
+  - "Acento prosódico en verbos reflexivos: me le-VAN-to, te DU-chas, se A-cues-ta — el acento recae en la raíz, no en el pronombre átono"
+  - "Irregularidades vocálicas en pronunciación: VUEL-vo (diptongo ue), em-PIE-za (diptongo ie) — vocal tónica diptongada"
+  - "Enlace de pronombres átonos con el verbo: me acuesto [me.aˈkwes.to] — frontera silábica entre pronombre y verbo en habla conectada"
+  - "Los días de la semana sin mayúscula: diferencia ortográfica con el inglés a internalizar desde esta unidad"
+
+habilidades_objetivo:
+  - A1-SK-EO-010
+  - A1-SK-CO-005
+  - A1-SK-CE-005
+  - A1-SK-EE-005
+  - A1-SK-IO-005
+
+declaraciones_puedo_hacer:
+  - "Puedo describir mi rutina diaria desde que me levanto hasta que me acuesto, con los horarios aproximados."
+  - "Puedo expresar la hora y decir a qué hora hago las actividades principales del día."
+  - "Puedo decir qué hago habitualmente los días de la semana y con qué frecuencia."
+  - "Puedo entender cuando alguien me describe su rutina diaria en español."
+  - "Puedo escribir mi horario semanal de forma comprensible."
+
+contenido_cultural:
+  nota: >
+    Los horarios de comida y trabajo en España difieren significativamente del mundo anglófono.
+    El almuerzo (la comida) es la comida principal del día y se realiza entre las 14:00 y las 15:30;
+    la cena suele ser entre las 21:00 y las 22:30. Entender este calendario gastronómico es necesario
+    para no llegar a los restaurantes fuera del horario de servicio.
+  variacion_regional: >
+    El horario español es particular: en México, Colombia y la mayoría de países latinoamericanos,
+    el almuerzo es a las 13:00 y la cena a las 19:00–20:00, más cercano al horario angloamericano.
+    La siesta merece un matiz: en las ciudades actuales ha disminuido significativamente; hace más
+    referencia a un breve descanso tras la comida que al largo sueño de la imagen popular.
+  contraste_cultural: >
+    En la cultura anglófona, el trabajo típico es de 9 a 5 con pausa breve para comer. En España
+    predomina el horario partido (con dos a tres horas de pausa para comer) aunque la jornada
+    intensiva se extiende. Esto explica por qué los restaurantes en España no abren para cenar
+    antes de las 20:30 y por qué las tiendas pueden cerrar de 14:00 a 17:00.
+
+actividades:
+  - id: A1_U06_ACT01
+    tipo: "input"
+    descripcion: >
+      El estudiante escucha (o lee) la descripción de la rutina completa de Carlos: desde las 7:00
+      hasta las 23:00, con todas las actividades, horarios y expresiones de frecuencia. Completa una
+      línea de tiempo con actividades y horas, y responde preguntas de comprensión. En una segunda
+      parte, lee el horario semanal de otra persona y responde cinco preguntas de comprensión.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-CO-005
+      - A1-SK-CE-005
+
+  - id: A1_U06_ACT02
+    tipo: "output_guiado"
+    descripcion: >
+      El estudiante recibe diez actividades de rutina desordenadas con pronombres reflexivos omitidos.
+      Primero añade el pronombre correcto (___ levanto, ___ ducho, ___ acuesto). Luego ordena las
+      actividades cronológicamente y las conecta con expresiones de hora y frecuencia para formar
+      un párrafo sobre su propia rutina. El agente verifica pronombres reflexivos, irregulares y
+      expresiones de hora.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-010
+      - A1-SK-EE-005
+
+  - id: A1_U06_ACT03
+    tipo: "practica"
+    descripcion: >
+      El agente pregunta al estudiante sobre su rutina con preguntas concretas: '¿A qué hora te
+      despiertas?', '¿Qué desayunas normalmente?', '¿Cuándo sales del trabajo?'. El estudiante
+      responde usando verbos reflexivos, irregulares y expresiones de hora. En una segunda fase,
+      el agente describe su propia rutina ficticia y el estudiante hace al menos tres preguntas de
+      seguimiento. Retroalimentación sobre pronombres reflexivos y verbos irregulares.
+    duracion_estimada: "30–35 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-010
+      - A1-SK-CO-005
+      - A1-SK-IO-005
+
+  - id: A1_U06_ACT04
+    tipo: "aplicacion"
+    descripcion: >
+      El estudiante describe oralmente su rutina completa de un día de semana típico desde que
+      se despierta hasta que se acuesta, con horarios concretos. La descripción debe incluir:
+      al menos seis actividades, tres horas concretas, dos expresiones de frecuencia, al menos
+      un verbo reflexivo y uno irregular. Sin apoyo escrito. El agente hace preguntas de comprensión
+      al final para verificar. Retroalimentación detallada sobre reflexivos e irregulares.
+    duracion_estimada: "25–30 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-010
+      - A1-SK-CO-005
+      - A1-SK-CE-005
+      - A1-SK-EE-005
+      - A1-SK-IO-005
+
+recursos_recomendados:
+  - "Aula Internacional Nueva Edición 1 (A1), Editorial Difusión — unidad sobre la rutina y los horarios"
+  - "ELE Actual A1, SM — sección de verbos reflexivos y expresiones de tiempo"
+  - "Gramática básica del estudiante de español, Coste et al., Difusión — sección: verbos reflexivos"
+  - "Canciones en español con estructuras de rutina diaria (versiones didácticas en YouTube)"
+  - "Blogs de hispanos que describen su rutina: input auténtico de registro informal"
+
+criterios_evaluacion:
+  - id: A1-CR-017
+    descripcion: "El estudiante describe su rutina diaria con al menos seis actividades e indica la hora de al menos tres de ellas"
+    nivel_minimo: >
+      Menciona al menos cuatro actividades en orden cronológico lógico con alguna referencia
+      temporal (mañana, tarde, noche), aunque los horarios exactos sean aproximados.
+    nivel_optimo: >
+      Describe seis o más actividades en orden cronológico con horas concretas usando 'a las + hora',
+      incluyendo expresiones como 'y cuarto', 'y media' o 'menos cuarto' cuando corresponde.
+
+  - id: A1-CR-018
+    descripcion: "El estudiante usa verbos reflexivos con los pronombres reflexivos correctos"
+    nivel_minimo: >
+      Produce los verbos reflexivos más frecuentes (levantarse, ducharse, acostarse) con el pronombre
+      correcto para la primera persona, aunque cometa errores en otras personas.
+    nivel_optimo: >
+      Usa verbos reflexivos con el pronombre correcto en primera y segunda persona del singular de
+      forma consistente, y usa al menos un verbo irregular de raíz (volver, dormir, empezar) correctamente.
+
+  - id: A1-CR-019
+    descripcion: "El estudiante expresa frecuencia usando las expresiones apropiadas en posición correcta"
+    nivel_minimo: >
+      Usa al menos dos expresiones de frecuencia distintas (siempre, a veces, nunca) de forma
+      reconocible, aunque su posición en la oración no siempre sea la óptima.
+    nivel_optimo: >
+      Usa tres o más expresiones de frecuencia con variedad (normalmente, a menudo, casi nunca)
+      y las coloca de forma natural en la oración, tanto antes del verbo como al final.
+
+notas_pedagogicas: >
+  Los verbos reflexivos son uno de los elementos gramaticales más difíciles para el estudiante
+  anglófono porque requieren un pronombre extra antes del verbo que en inglés no existe. El error
+  de omitir el pronombre ('levanto' en lugar de 'me levanto') es muy frecuente y persistente;
+  exagerar la prominencia del pronombre en la presentación inicial.
+
+  Los verbos irregulares de esta unidad (hacer, salir, volver, dormir, empezar) tienen
+  irregularidades distintas: hago/salgo son irregulares solo en 1ª persona singular; volver/dormir
+  tienen alternancia o>ue; empezar tiene e>ie. Presentarlos por tipo ayuda a la memorización.
+
+  La práctica de la hora puede parecer repetitiva pero es instrumental: el estudiante que no
+  domina la expresión de la hora no puede describir una rutina correctamente. Dedicar una sesión
+  específica a la hora antes de abordar las actividades de rutina.
+
+  El choque cultural de los horarios hispanos (almuerzo tarde, cena tarde) puede usarse como
+  motivación para la unidad: resulta sorprendente e incluso increíble para el estudiante anglófono.
+
+perfil_aprendiz:
+  motivacion_principal:
+    - "Comunicación cotidiana: describir la rutina propia es una de las primeras conversaciones al conocer a alguien"
+    - "Comprensión cultural: entender los horarios hispanohablantes es esencial para evitar malentendidos al viajar"
+    - "Integración laboral: describir la rutina de trabajo en conversaciones informales con colegas hispanos"
+  dificultades_esperadas:
+    - "Omisión del pronombre reflexivo: error sistemático por interferencia del inglés; requiere práctica repetida"
+    - "Irregularidades verbales: los cinco verbos irregulares tienen patrones distintos que deben memorizarse individualmente"
+    - "Expresiones de hora con fracciones: 'y cuarto', 'y media', 'menos cuarto' son convencionales, no calculables desde el inglés"
+  adaptaciones_posibles:
+    - "Horarios atípicos (trabajo nocturno, turnos rotativos): adaptar actividades de práctica para reflejar la rutina real"
+    - "Dificultades con los irregulares: ofrecer tabla de apoyo con formas irregulares durante primeras actividades guiadas"
+    - "Poco tiempo para practicar: enfocarse en los verbos reflexivos más frecuentes y las horas en punto/media primero"
+
+estado: "revisado"

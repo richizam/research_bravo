@@ -1,0 +1,129 @@
+# Plantilla YAML de unidad — todos los campos obligatorios
+# Instrucciones: reemplazar los valores entre <> con los datos reales.
+# Los comentarios (#) son guías; eliminarlos en unidades finales si se desea.
+
+id: "<NIVEL_UNN>"                          # Ej: A1_U01
+titulo: "<Título de la unidad>"
+nivel: "<A1|A2|B1|B2|C1|C2>"
+numero_unidad: 0                            # Entero: 1–10 para A1
+
+tema_central: >
+  <Descripción breve del tema o situación comunicativa que articula la unidad,
+  en 1–2 oraciones completas.>
+
+duracion_estimada: "<N–M horas de práctica activa>"
+
+unidades_prerequisito:                      # Lista de IDs; [] si es la primera unidad
+  - "<NIVEL_UNN>"
+
+funciones_comunicativas:                    # Mínimo 3; formuladas como acciones
+  - "<Función comunicativa 1>"
+  - "<Función comunicativa 2>"
+  - "<Función comunicativa 3>"
+
+vocabulario_clave:                          # Máximo 25 elementos en A1
+  - campo: "<Subcampo semántico 1>"
+    terminos:
+      - "<término 1>"
+      - "<término 2>"
+  - campo: "<Subcampo semántico 2>"
+    terminos:
+      - "<término 3>"
+      - "<término 4>"
+
+contenido_gramatical:                       # (N) = nuevo, (R) = reciclado
+  - tipo: "nuevo"
+    descripcion: "<Estructura gramatical nueva>"
+  - tipo: "reciclado"
+    descripcion: "<Estructura gramatical reciclada>"
+
+contenido_fonetico:                         # Fenómenos fonéticos; foco receptivo en A1
+  - "<Fenómeno fonético 1>"
+  - "<Fenómeno fonético 2>"
+
+habilidades_objetivo:                       # IDs del catálogo 04_skills/
+  - "<NIVEL-SK-NNN>"
+  - "<NIVEL-SK-NNN>"
+
+declaraciones_puedo_hacer:                  # Mínimo 3; formato: "Puedo [verbo] [contexto]"
+  - "Puedo <acción comunicativa 1>."
+  - "Puedo <acción comunicativa 2>."
+  - "Puedo <acción comunicativa 3>."
+
+contenido_cultural:
+  nota: >
+    <Descripción del elemento cultural en 2–5 oraciones.>
+  variacion_regional: >
+    <Diferencias relevantes entre variedades del español, si aplica. "N/A" si no aplica.>
+  contraste_cultural: >
+    <Diferencia con la cultura anglófona u otra L1, si aplica. "N/A" si no aplica.>
+
+actividades:                                # Mínimo 4; secuencia IOPA
+  - id: "<NIVEL_UNN_ACT01>"
+    tipo: "input"                           # input | output_guiado | practica | aplicacion
+    descripcion: >
+      <Qué hace el estudiante en esta actividad, en 2–4 oraciones.>
+    duracion_estimada: "<N> minutos"
+    habilidades_trabajadas:
+      - "<NIVEL-SK-NNN>"
+
+  - id: "<NIVEL_UNN_ACT02>"
+    tipo: "output_guiado"
+    descripcion: >
+      <Descripción de la actividad de output guiado.>
+    duracion_estimada: "<N> minutos"
+    habilidades_trabajadas:
+      - "<NIVEL-SK-NNN>"
+
+  - id: "<NIVEL_UNN_ACT03>"
+    tipo: "practica"
+    descripcion: >
+      <Descripción de la actividad de práctica semiestructurada.>
+    duracion_estimada: "<N> minutos"
+    habilidades_trabajadas:
+      - "<NIVEL-SK-NNN>"
+
+  - id: "<NIVEL_UNN_ACT04>"
+    tipo: "aplicacion"
+    descripcion: >
+      <Descripción de la tarea comunicativa integradora final.>
+    duracion_estimada: "<N> minutos"
+    habilidades_trabajadas:
+      - "<NIVEL-SK-NNN>"
+
+recursos_recomendados:                      # Mínimo 1; sin URLs comerciales
+  - "<Recurso pedagógico 1>"
+  - "<Recurso pedagógico 2>"
+
+criterios_evaluacion:                       # Mínimo 3; IDs patrón NIVEL-CR-NNN
+  - id: "<NIVEL-CR-NNN>"
+    descripcion: "<Qué hace el estudiante para demostrar la competencia>"
+    nivel_minimo: "<Desempeño mínimo aceptable>"
+    nivel_optimo: "<Desempeño excelente>"
+
+  - id: "<NIVEL-CR-NNN>"
+    descripcion: "<Descripción del criterio>"
+    nivel_minimo: "<Nivel mínimo>"
+    nivel_optimo: "<Nivel óptimo>"
+
+  - id: "<NIVEL-CR-NNN>"
+    descripcion: "<Descripción del criterio>"
+    nivel_minimo: "<Nivel mínimo>"
+    nivel_optimo: "<Nivel óptimo>"
+
+notas_pedagogicas: >
+  <Observaciones sobre dificultades anticipadas, estrategias de enseñanza,
+  errores frecuentes y datos relevantes para el diseño de actividades o
+  configuración del agente. 100–300 palabras.>
+
+perfil_aprendiz:
+  motivacion_principal:
+    - "<Motivación del estudiante que atiende esta unidad, ej: viajes>"
+    - "<Segunda motivación, si aplica>"
+  dificultades_esperadas:
+    - "<Aspecto difícil 1 para el perfil objetivo>"
+    - "<Aspecto difícil 2>"
+  adaptaciones_posibles:
+    - "<Ajuste posible para estudiantes con necesidades diferentes>"
+
+estado: "borrador"                          # borrador | revisado | aprobado

@@ -1,0 +1,221 @@
+nivel: A1
+descripcion: >
+  Nivel básico inicial según el MCER. El estudiante puede comprender y usar
+  expresiones cotidianas y frases básicas para satisfacer necesidades concretas.
+  Puede presentarse, preguntar y responder sobre datos personales y manejar
+  situaciones comunicativas predecibles del entorno inmediato.
+
+duracion_total_estimada: "40–50 horas de práctica activa"
+numero_unidades: 10
+vocabulario_total_estimado: 210
+nivel_salida_mcer: A1
+
+unidades:
+  - id: A1_U01
+    titulo: "Saludos y presentaciones"
+    numero: 1
+    tema: "Presentación personal"
+    funcion_dominante: "Presentarse e intercambiar datos personales"
+    duracion_estimada: "4–5 horas de práctica activa"
+    prerequisitos: []
+    gramatica_clave:
+      - "Verbos ser y llamarse (presente singular)"
+      - "Pronombres personales sujeto: yo, tú, él, ella, usted"
+    vocabulario_clave:
+      - "Saludos y despedidas"
+      - "Datos personales: nombre, nacionalidad, edad, profesión"
+      - "Alfabeto español"
+      - "Números 0–20"
+    hito_cultural: "Normas de cortesía al saludar en España y América Latina"
+    tarea_final: "Conversación breve de presentación con un interlocutor desconocido"
+    estado: aprobado
+
+  - id: A1_U02
+    titulo: "Pedir comida en un restaurante"
+    numero: 2
+    tema: "Restaurante y alimentación"
+    funcion_dominante: "Pedir y confirmar un pedido en un restaurante"
+    duracion_estimada: "4–5 horas de práctica activa"
+    prerequisitos:
+      - A1_U01
+    gramatica_clave:
+      - "Verbo querer (presente) para hacer pedidos"
+      - "Artículo definido e indefinido"
+    vocabulario_clave:
+      - "Platos y bebidas básicos"
+      - "Expresiones de pedido: Para mí..., ¿Me pone...?"
+      - "La cuenta, propina"
+    hito_cultural: "Sistema de propinas en España, México y Argentina"
+    tarea_final: "Simular una visita completa a un restaurante: pedir, confirmar, pedir la cuenta"
+    estado: aprobado
+
+  - id: A1_U03
+    titulo: "En la tienda"
+    numero: 3
+    tema: "Compras cotidianas"
+    funcion_dominante: "Comprar artículos básicos y preguntar precios"
+    duracion_estimada: "4–5 horas de práctica activa"
+    prerequisitos:
+      - A1_U01
+    gramatica_clave:
+      - "Verbos regulares -AR: buscar, necesitar, comprar"
+      - "Concordancia adjetivo-sustantivo (género y número)"
+    vocabulario_clave:
+      - "Ropa básica y accesorios"
+      - "Colores"
+      - "Tallas y medidas"
+      - "Números 21–1000, precios"
+    hito_cultural: "Regateo en mercados informales vs. precio fijo en tiendas"
+    tarea_final: "Completar una compra de tres artículos en una tienda simulada"
+    estado: revisado
+
+  - id: A1_U04
+    titulo: "Mi familia y las personas que conozco"
+    numero: 4
+    tema: "Familia y descripción de personas"
+    funcion_dominante: "Describir personas y relaciones familiares"
+    duracion_estimada: "4–5 horas de práctica activa"
+    prerequisitos:
+      - A1_U01
+    gramatica_clave:
+      - "Verbo tener (presente)"
+      - "Adjetivos posesivos: mi, tu, su, nuestro"
+      - "Adjetivos descriptivos: acuerdo en género y número"
+    vocabulario_clave:
+      - "Miembros de la familia: padre, madre, hermano, hijo, abuelo..."
+      - "Adjetivos de descripción física: alto, bajo, joven, mayor, rubio, moreno"
+      - "Estado civil básico"
+    hito_cultural: "Importancia de la familia extendida en la cultura hispana; uso de don/doña"
+    tarea_final: "Presentar a tres miembros de la familia con descripción física y relación"
+    estado: revisado
+
+  - id: A1_U05
+    titulo: "¿Dónde está? La ciudad y los lugares"
+    numero: 5
+    tema: "Ciudad, ubicación y orientación"
+    funcion_dominante: "Pedir y dar instrucciones para llegar a un lugar"
+    duracion_estimada: "5–6 horas de práctica activa"
+    prerequisitos:
+      - A1_U01
+      - A1_U02
+    gramatica_clave:
+      - "Verbo estar (presente) para localización"
+      - "Preposiciones de lugar: en, al lado de, enfrente de, detrás de"
+      - "Verbos de movimiento: ir, girar, seguir, cruzar"
+    vocabulario_clave:
+      - "Lugares públicos: banco, hospital, supermercado, estación de metro"
+      - "Puntos cardinales y de referencia"
+      - "Adverbios de lugar: aquí, allí, cerca, lejos, a la derecha, a la izquierda"
+    hito_cultural: "Sistemas de direcciones: número, piso, cuadra, manzana según país"
+    tarea_final: "Dar instrucciones para llegar de un punto A a un punto B en un mapa"
+    estado: revisado
+
+  - id: A1_U06
+    titulo: "Mi rutina diaria"
+    numero: 6
+    tema: "Actividades cotidianas y horarios"
+    funcion_dominante: "Describir la rutina diaria y los horarios"
+    duracion_estimada: "5–6 horas de práctica activa"
+    prerequisitos:
+      - A1_U01
+      - A1_U03
+    gramatica_clave:
+      - "Verbos reflexivos: levantarse, ducharse, acostarse"
+      - "Irregulares en presente: ir, hacer, salir, volver"
+      - "Expresiones de frecuencia: siempre, normalmente, a veces, nunca"
+      - "Expresiones de hora: ¿A qué hora...? / A las..."
+    vocabulario_clave:
+      - "Actividades de la rutina: despertarse, desayunar, trabajar, cenar"
+      - "Momentos del día: mañana, mediodía, tarde, noche"
+      - "Días de la semana"
+    hito_cultural: "Horarios de comida en España vs. América Latina vs. mundo anglófono"
+    tarea_final: "Describir la rutina completa de un día típico de lunes a viernes"
+    estado: revisado
+
+  - id: A1_U07
+    titulo: "¿Qué te gusta? El tiempo libre"
+    numero: 7
+    tema: "Gustos, preferencias y ocio"
+    funcion_dominante: "Expresar gustos y preferencias sobre actividades de ocio"
+    duracion_estimada: "4–5 horas de práctica activa"
+    prerequisitos:
+      - A1_U01
+      - A1_U04
+    gramatica_clave:
+      - "Estructura gustar + sustantivo / infinitivo"
+      - "También encantar, odiar en la misma estructura"
+      - "Verbo preferir (irregular: prefiero, prefieres...)"
+    vocabulario_clave:
+      - "Actividades de ocio: música, cine, deporte, viajes, leer, cocinar"
+      - "Expresiones de intensidad: mucho, bastante, un poco, nada"
+    hito_cultural: "La tertulia y la cultura del café; deportes en países hispanohablantes"
+    tarea_final: "Describir los gustos y aficiones personales comparándolos con los de un amigo"
+    estado: revisado
+
+  - id: A1_U08
+    titulo: "Mi trabajo y mis estudios"
+    numero: 8
+    tema: "Trabajo, profesión y estudios"
+    funcion_dominante: "Hablar del trabajo, los estudios y las habilidades básicas"
+    duracion_estimada: "4–5 horas de práctica activa"
+    prerequisitos:
+      - A1_U01
+      - A1_U06
+    gramatica_clave:
+      - "Verbos saber y poder + infinitivo"
+      - "Ser para profesiones: soy médico, es profesora"
+      - "Preguntas con dónde y qué para trabajo y estudios"
+    vocabulario_clave:
+      - "Profesiones básicas: médico, profesor, ingeniero, estudiante, enfermero"
+      - "Lugares de trabajo: hospital, colegio, oficina, fábrica"
+      - "Asignaturas y áreas de estudio"
+    hito_cultural: "Tuteo vs. ustedeo en el ámbito laboral según país y contexto"
+    tarea_final: "Presentar la vida profesional o académica propia en un contexto de entrevista informal"
+    estado: revisado
+
+  - id: A1_U09
+    titulo: "En casa"
+    numero: 9
+    tema: "Hogar y espacio doméstico"
+    funcion_dominante: "Describir el hogar y ubicar objetos en el espacio"
+    duracion_estimada: "4–5 horas de práctica activa"
+    prerequisitos:
+      - A1_U05
+      - A1_U06
+    gramatica_clave:
+      - "Hay + sustantivo para existencia"
+      - "Estar + preposición de lugar para ubicación de objetos"
+      - "Adjetivos valorativos: grande, pequeño, cómodo, moderno, antiguo"
+    vocabulario_clave:
+      - "Tipos de vivienda: piso, casa, apartamento, habitación"
+      - "Habitaciones: cocina, salón, dormitorio, baño, terraza"
+      - "Muebles y electrodomésticos básicos"
+    hito_cultural: "El piso compartido en España; diferencias en la vivienda típica por país"
+    tarea_final: "Describir el hogar propio o ideal con ubicación de los muebles principales"
+    estado: revisado
+
+  - id: A1_U10
+    titulo: "Repaso y cierre del nivel A1"
+    numero: 10
+    tema: "Integración de todos los contenidos A1"
+    funcion_dominante: "Producir un discurso autobiográfico integrador básico"
+    duracion_estimada: "5–6 horas de práctica activa"
+    prerequisitos:
+      - A1_U01
+      - A1_U02
+      - A1_U03
+      - A1_U04
+      - A1_U05
+      - A1_U06
+      - A1_U07
+      - A1_U08
+      - A1_U09
+    gramatica_clave:
+      - "Integración de toda la gramática A1 (sin contenido nuevo)"
+    vocabulario_clave:
+      - "Repaso de los 210 términos introducidos en A1"
+    hito_cultural: "Síntesis de la diversidad cultural hispanohablante"
+    tarea_final: >
+      Presentación oral o escrita autobiográfica de 2–3 minutos/párrafos:
+      quién soy, dónde vivo, mi familia, mi trabajo, mi rutina y mis gustos.
+    estado: revisado

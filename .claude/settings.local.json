@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -h \"id: A1-CR-\" C:/Ricardo/research_bravo/03_units/A1_U0*/unit.yaml | sort)"
+    ]
+  }
+}

@@ -1,0 +1,244 @@
+id: A1_U09
+titulo: "En casa"
+nivel: A1
+numero_unidad: 9
+
+tema_central: >
+  El estudiante aprende a describir su hogar: el tipo de vivienda, las habitaciones que tiene,
+  los muebles y objetos principales y la ubicación de estos dentro de la casa. La situación
+  comunicativa central es describir el propio hogar a un amigo que va a visitarlo por primera vez,
+  y también expresar valoración sobre la vivienda.
+
+duracion_estimada: "4–5 horas de práctica activa"
+
+unidades_prerequisito:
+  - A1_U05
+  - A1_U06
+
+funciones_comunicativas:
+  - "Describir el tipo de vivienda: Vivo en un piso de tres habitaciones en el centro"
+  - "Describir las habitaciones: Hay una cocina grande, un salón, dos dormitorios y un baño"
+  - "Ubicar objetos y muebles: El sofá está delante del televisor / Las llaves están encima de la mesa"
+  - "Expresar valoración del hogar: Me encanta mi casa, es muy cómoda / El piso es antiguo pero tiene mucho encanto"
+  - "Hablar de lo que hay en casa: Hay una lavadora pero no hay lavavajillas / Tenemos garaje y jardín"
+
+vocabulario_clave:
+  - campo: "Tipos de vivienda"
+    terminos:
+      - "el piso"
+      - "la casa"
+      - "el chalet"
+      - "el apartamento"
+      - "la habitación (de alquiler)"
+      - "el estudio"
+  - campo: "Habitaciones"
+    terminos:
+      - "la cocina"
+      - "el salón / la sala de estar"
+      - "el dormitorio / la habitación"
+      - "el baño / el aseo"
+      - "la terraza"
+      - "el balcón"
+      - "el garaje"
+      - "el jardín"
+      - "el pasillo"
+      - "el comedor"
+  - campo: "Muebles"
+    terminos:
+      - "el sofá"
+      - "la cama"
+      - "la mesa"
+      - "la silla"
+      - "el armario"
+      - "la estantería"
+      - "el escritorio"
+      - "la mesita de noche"
+  - campo: "Electrodomésticos básicos"
+    terminos:
+      - "la nevera / el refrigerador"
+      - "la lavadora"
+      - "el microondas"
+      - "el televisor"
+      - "el lavavajillas"
+      - "el horno"
+  - campo: "Adjetivos valorativos"
+    terminos:
+      - "grande, pequeño/a"
+      - "cómodo/a, incómodo/a"
+      - "moderno/a, antiguo/a"
+      - "luminoso/a, oscuro/a"
+      - "ruidoso/a, tranquilo/a"
+      - "acogedor/a"
+
+contenido_gramatical:
+  - tipo: "nuevo"
+    descripcion: "Hay + sustantivo para existencia: 'Hay un sofá grande', 'No hay garaje', '¿Hay ascensor?' — invariable en número"
+  - tipo: "nuevo"
+    descripcion: "Preposiciones de ubicación ampliadas: encima de, debajo de, dentro de, fuera de, delante de, detrás de, al lado de, entre"
+  - tipo: "nuevo"
+    descripcion: "Adjetivos valorativos con ser (característica permanente): 'El piso es luminoso y cómodo'"
+  - tipo: "nuevo"
+    descripcion: "Vivir en + tipo de vivienda / lugar: 'Vivo en un piso', 'Vivo en el centro'"
+  - tipo: "reciclado"
+    descripcion: "Estar + preposición para ubicación de objetos (de A1_U05): 'El libro está encima de la mesa'"
+  - tipo: "reciclado"
+    descripcion: "Artículos definidos e indefinidos con sustantivos de casa"
+  - tipo: "reciclado"
+    descripcion: "Concordancia adjetivo-sustantivo (de A1_U03, A1_U04)"
+  - tipo: "contraste_ingles"
+    descripcion: "Hay es invariable para existencia ('Hay un sofá / Hay tres habitaciones'); estar indica ubicación de algo conocido. En inglés ambas usan 'there is/are' o 'be', lo que genera confusión. El estudiante puede añadir concordancia incorrectamente a hay."
+
+contenido_fonetico:
+  - "La h muda en vocabulario de vivienda: habitación [aβiˈtasjon], hogar [oˈɣar], hay [aj] — nunca se pronuncia en español"
+  - "El sonido ch: ducha [ˈdutʃa], leche, noche — dígrafo ch representa /tʃ/ como en inglés 'church'"
+  - "Pronunciación de electrodomésticos: micro-ON-das, la-va-DO-ra — identificar la sílaba tónica"
+  - "Entonación en frases de valoración con contraste: 'Es muy cómodo ↗, pero un poco oscuro ↘'"
+
+habilidades_objetivo:
+  - A1-SK-EO-013
+  - A1-SK-EE-003
+  - A1-SK-CO-004
+  - A1-SK-EO-014
+
+declaraciones_puedo_hacer:
+  - "Puedo describir mi tipo de vivienda, cuántas habitaciones tiene y dónde está."
+  - "Puedo decir qué hay (y qué no hay) en mi casa usando hay/no hay."
+  - "Puedo ubicar objetos y muebles dentro de una habitación usando preposiciones de lugar."
+  - "Puedo expresar mi valoración de la vivienda usando adjetivos con la concordancia correcta."
+  - "Puedo escribir una descripción breve de mi habitación favorita con los muebles principales."
+
+contenido_cultural:
+  nota: >
+    La vivienda compartida (el piso compartido en España, el departamento compartido en contextos
+    latinoamericanos) es muy habitual entre estudiantes y jóvenes profesionales en las grandes ciudades
+    hispanohablantes, impulsada por los elevados precios de la vivienda. El piso de estudiantes con
+    cuatro o cinco inquilinos es una experiencia formativa muy común entre los 18 y los 30 años en España.
+  variacion_regional: >
+    El léxico de vivienda varía: en España, la unidad de habitación en un edificio es un piso; en México,
+    Colombia y otros países latinoamericanos es un departamento o apartamento. El baño (con ducha o bañera)
+    se distingue del aseo (solo inodoro y lavabo). El portero/conserje cuida el edificio; en muchos edificios
+    latinoamericanos se llama vigilante y tiene funciones más amplias que el conserje anglosajón.
+  contraste_cultural: >
+    En la cultura anglófona, la vivienda propia (casa con jardín) es con frecuencia el ideal de éxito
+    social. En las grandes ciudades hispanohablantes (Madrid, Barcelona, Ciudad de México, Buenos Aires),
+    vivir en un piso de alquiler es la norma para una amplia franja de la población, sin la connotación
+    negativa que puede tener el alquiler en algunos contextos anglosajones.
+
+actividades:
+  - id: A1_U09_ACT01
+    tipo: "input"
+    descripcion: >
+      El estudiante escucha (o lee) la descripción de dos viviendas: (a) un piso compartido de estudiantes
+      en el centro con cuatro habitaciones, y (b) un chalet familiar con jardín y garaje. Para cada vivienda
+      completa un esquema: tipo, habitaciones, muebles mencionados, valoración del hablante. Luego asocia
+      diez frases de ubicación de objetos con el plano de la vivienda correspondiente.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-CO-004
+
+  - id: A1_U09_ACT02
+    tipo: "output_guiado"
+    descripcion: >
+      El estudiante recibe el plano de una habitación sencilla con quince objetos numerados. Primero
+      identifica el nombre de cada objeto. Luego escribe diez frases de ubicación usando preposiciones
+      variadas: 'La cama está al lado de la ventana', 'Los libros están encima de la estantería'. Finalmente
+      escribe tres frases de valoración con adjetivos y ser: 'La habitación es luminosa pero pequeña.'
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-013
+      - A1-SK-EE-003
+
+  - id: A1_U09_ACT03
+    tipo: "practica"
+    descripcion: >
+      El agente y el estudiante intercambian información sobre sus respectivas viviendas. El agente hace
+      preguntas: '¿Cuántas habitaciones tienes?', '¿Hay balcón?', '¿Dónde está el baño?'. El estudiante
+      responde y a su vez pregunta al agente, que describe su vivienda ficticia. En una segunda parte,
+      el estudiante ayuda al agente a encontrar un objeto perdido: '¿Están las llaves encima de la mesa?',
+      'No, están dentro del cajón.' Retroalimentación sobre hay/estar, preposiciones y concordancia.
+    duracion_estimada: "30–35 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-013
+      - A1-SK-CO-004
+      - A1-SK-EO-014
+
+  - id: A1_U09_ACT04
+    tipo: "aplicacion"
+    descripcion: >
+      El estudiante describe su vivienda real o ideal en detalle al agente. La descripción debe incluir:
+      (1) tipo de vivienda y ubicación; (2) número y tipo de habitaciones; (3) descripción detallada de
+      la habitación favorita con ubicación de al menos cinco objetos; (4) valoración con al menos tres
+      adjetivos con concordancia correcta; (5) lista de lo que hay y lo que no hay. Sin apoyo escrito.
+      El agente hace tres preguntas de seguimiento. Retroalimentación al final.
+    duracion_estimada: "25–30 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-013
+      - A1-SK-EE-003
+      - A1-SK-CO-004
+      - A1-SK-EO-014
+
+recursos_recomendados:
+  - "Aula Internacional Nueva Edición 1 (A1), Editorial Difusión — unidad sobre la vivienda"
+  - "ELE Actual A1, SM — sección de vocabulario de casa y muebles"
+  - "Gramática básica del estudiante de español, Coste et al., Difusión — sección: hay vs. estar"
+  - "Páginas de alquiler de vivienda hispanohablantes (Idealista.es, Vivanuncios.com.mx): anuncios de pisos como input auténtico"
+  - "IKEA España/México (catálogo en línea): vocabulario auténtico de muebles y decoración"
+
+criterios_evaluacion:
+  - id: A1-CR-026
+    descripcion: "El estudiante describe su vivienda indicando tipo, número de habitaciones y ubicación"
+    nivel_minimo: >
+      Menciona el tipo de vivienda y al menos tres habitaciones de forma comprensible, aunque use estar
+      en lugar de hay para la existencia o cometa errores de concordancia.
+    nivel_optimo: >
+      Distingue correctamente hay (existencia) de estar (ubicación), describe la vivienda con adjetivos
+      valorativos y menciona todas las habitaciones principales con vocabulario preciso.
+
+  - id: A1-CR-027
+    descripcion: "El estudiante ubica objetos y muebles dentro de una habitación usando preposiciones de lugar"
+    nivel_minimo: >
+      Ubica al menos tres objetos con preposiciones de lugar reconocibles y el verbo estar, aunque
+      algunas preposiciones no sean las más precisas.
+    nivel_optimo: >
+      Ubica cinco o más objetos con preposiciones variadas y precisas (encima de, debajo de, entre,
+      delante de), usando estar de forma consistente y las contracciones al/del cuando corresponde.
+
+  - id: A1-CR-028
+    descripcion: "El estudiante expresa valoración de la vivienda usando adjetivos con concordancia correcta"
+    nivel_minimo: >
+      Expresa al menos dos valoraciones con adjetivos reconocibles, aunque la concordancia de género
+      o número sea incorrecta ocasionalmente.
+    nivel_optimo: >
+      Usa tres o más adjetivos de valoración con concordancia correcta, combina valoraciones positivas
+      y negativas de forma matizada y usa muy o bastante para graduar la intensidad.
+
+notas_pedagogicas: >
+  La distinción hay/estar es el reto gramatical central de esta unidad. El error más frecuente es
+  usar está cuando se debe usar hay: 'Está una lavadora en la cocina' en lugar de 'Hay una lavadora
+  en la cocina'. La regla práctica: cuando el objeto se menciona por primera vez o de forma indefinida,
+  se usa hay; cuando es conocido o específico, se usa estar. Ejemplos contrastivos desde el primer
+  día son esenciales.
+
+  El vocabulario de muebles y electrodomésticos tiene muchos cognados con el inglés (sofá, televisor,
+  microondas) que facilitan la adquisición. Aprovechar los cognados para reducir la carga cognitiva
+  y dedicar más tiempo a los no cognados (la nevera, el armario, la estantería).
+
+  Las preposiciones de ubicación ampliadas (encima de, debajo de, al lado de) se trabajaron en
+  A1_U05 con lugares de la ciudad. Esta unidad amplía ese sistema al contexto del hogar, lo que
+  permite reciclar y consolidar en un nuevo contexto sin estructuras completamente nuevas.
+
+perfil_aprendiz:
+  motivacion_principal:
+    - "Vida cotidiana: describir la propia vivienda es necesario en conversaciones informales con hispanohablantes"
+    - "Búsqueda de vivienda: el estudiante que planea vivir en un país hispanohablante necesita este vocabulario para buscar piso"
+    - "Interés por el hogar y la decoración: vocabulario concreto y visualmente rico"
+  dificultades_esperadas:
+    - "Distinción hay/estar: el error de usar está para existencia es muy frecuente y necesita corrección sistemática"
+    - "Preposiciones de ubicación compuestas: encima de, debajo de, delante de son multipalabras que se simplifican o confunden"
+    - "La h muda en habitación y hogar: el estudiante anglófono tiende a pronunciarla por interferencia del inglés"
+  adaptaciones_posibles:
+    - "Estudiantes que viven solos o en residencia: adaptar vocabulario para describir una habitación individual o zona común"
+    - "Estudiantes que buscan alojamiento en país hispanohablante: incluir vocabulario de anuncios de vivienda (alquiler, fianza, gastos incluidos)"
+    - "Interés en diseño de interiores: ampliar vocabulario de decoración y colores reciclando A1_U03"
+
+estado: "revisado"

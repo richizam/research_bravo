@@ -1,0 +1,242 @@
+id: A1_U05
+titulo: "¿Dónde está? La ciudad y los lugares"
+nivel: A1
+numero_unidad: 5
+
+tema_central: >
+  El estudiante aprende a orientarse en una ciudad hispanohablante: preguntar y dar instrucciones
+  para llegar a un lugar, describir la ubicación de sitios conocidos usando preposiciones de lugar
+  y verbos de movimiento. La situación comunicativa central es pedir indicaciones a un transeúnte
+  para ir desde un punto de partida a un destino en un mapa de ciudad.
+
+duracion_estimada: "4–5 horas de práctica activa"
+
+unidades_prerequisito:
+  - A1_U01
+  - A1_U02
+
+funciones_comunicativas:
+  - "Preguntar dónde está un lugar: Perdona, ¿sabes dónde está el banco? / ¿Hay una farmacia cerca?"
+  - "Dar instrucciones de ruta: Siga todo recto / Gire a la derecha en la segunda calle"
+  - "Describir la ubicación de un lugar: El banco está al lado del supermercado"
+  - "Comprender letreros y señalizaciones básicas: salida, entrada, metro, parada de autobús"
+
+vocabulario_clave:
+  - campo: "Lugares públicos"
+    terminos:
+      - "el banco"
+      - "el hospital"
+      - "la farmacia"
+      - "el supermercado"
+      - "el hotel"
+      - "el museo"
+      - "el correos"
+      - "la estación de metro / de autobús / de tren"
+      - "el parque"
+      - "el colegio"
+      - "el ayuntamiento"
+      - "la iglesia"
+  - campo: "Adverbios de lugar"
+    terminos:
+      - "aquí, allí, allá"
+      - "cerca (de), lejos (de)"
+      - "a la derecha, a la izquierda"
+      - "todo recto / seguir recto"
+      - "al fondo"
+      - "la primera / segunda / tercera calle"
+  - campo: "Preposiciones de lugar"
+    terminos:
+      - "en"
+      - "al lado de"
+      - "enfrente de"
+      - "detrás de"
+      - "entre"
+      - "cerca de"
+      - "lejos de"
+      - "al final de"
+      - "en la esquina de"
+  - campo: "Verbos de movimiento"
+    terminos:
+      - "ir"
+      - "girar"
+      - "seguir"
+      - "cruzar"
+      - "subir"
+      - "bajar"
+      - "tomar (el metro / el autobús)"
+  - campo: "Contracciones"
+    terminos:
+      - "a + el = al (girar al final, llegar al banco)"
+      - "de + el = del (al lado del hotel, enfrente del parque)"
+
+contenido_gramatical:
+  - tipo: "nuevo"
+    descripcion: "Verbo estar (presente) para localización: El banco está en la calle Mayor / ¿Dónde está la farmacia?"
+  - tipo: "nuevo"
+    descripcion: "Preposiciones de lugar: en, al lado de, enfrente de, detrás de, entre, cerca de, lejos de — con artículo"
+  - tipo: "nuevo"
+    descripcion: "Verbos de movimiento en presente/imperativo: ir, girar, seguir, cruzar, subir, bajar — para dar instrucciones"
+  - tipo: "nuevo"
+    descripcion: "Contracciones obligatorias: a + el = al, de + el = del"
+  - tipo: "nuevo"
+    descripcion: "Ordinalidad básica: la primera calle, el segundo semáforo, la tercera a la derecha"
+  - tipo: "reciclado"
+    descripcion: "hay para existencia: ¿Hay un banco cerca? / No hay farmacia en esta calle (de A1_U02)"
+  - tipo: "reciclado"
+    descripcion: "Artículos definidos e indefinidos con sustantivos de lugar"
+  - tipo: "contraste_ingles"
+    descripcion: "En español, la localización usa estar (no ser): 'El banco está aquí' (NO 'El banco es aquí'). Las contracciones al y del son obligatorias; en inglés no existen equivalentes (to the bank, of the park)"
+
+contenido_fonetico:
+  - "Enlace entre palabras (liaison): al aeropuerto [a.la.e.ɾo.ˈpweɾ.to], del este [de.ˈles.te] — la consonante final enlaza con la vocal inicial siguiente"
+  - "Vibrante simple /ɾ/ vs. múltiple /r/: pero (suave) vs. perro (fuerte); carretera, correos, barrio"
+  - "Pronunciación del grupo consonántico -tr-: tren, cruzar — sin aspiración, a diferencia del inglés"
+  - "Entonación en instrucciones directas: 'Siga todo recto y gire a la derecha ↘' — curva descendente"
+
+habilidades_objetivo:
+  - A1-SK-EO-014
+  - A1-SK-CO-004
+  - A1-SK-CE-003
+  - A1-SK-IO-003
+
+declaraciones_puedo_hacer:
+  - "Puedo preguntar a alguien en la calle dónde está un lugar o si hay un servicio cerca."
+  - "Puedo dar instrucciones sencillas para llegar a un lugar usando verbos de movimiento y preposiciones."
+  - "Puedo describir la ubicación de un lugar en relación con otro usando preposiciones como al lado de, enfrente de o entre."
+  - "Puedo comprender señales y letreros básicos en la ciudad."
+  - "Puedo pedir que repitan las instrucciones si no las entiendo a la primera."
+
+contenido_cultural:
+  nota: >
+    El sistema de dirección varía según el país y la ciudad. En España y muchos países latinoamericanos
+    se usa nombre de calle y número. En ciudades latinoamericanas más nuevas es frecuente el sistema
+    de manzanas o cuadras (bloques): 'a dos cuadras del parque'. En México también se usan referencias
+    a colonias (barrios administrativos). '¿Cuántas cuadras?' = 'How many blocks?'
+  variacion_regional: >
+    El barrio como unidad de vida social es fundamental en la cultura hispanohablante: los habitantes
+    conocen los comercios del mismo y las referencias se hacen en relación al barrio propio (barrio
+    de la Latina, colonia Roma). Las ciudades históricas tienen un casco antiguo con calles irregulares;
+    las ciudades latinoamericanas más nuevas tienen trama cuadricular que facilita las instrucciones.
+  contraste_cultural: >
+    En la cultura anglófona, pedir indicaciones a desconocidos puede resultar incómodo. En las culturas
+    hispanohablantes, detener a un transeúnte con 'Perdona, ¿sabes dónde está...?' es perfectamente
+    aceptable. El interlocutor suele acompañar las instrucciones con gestos físicos que el estudiante
+    debe aprender a interpretar.
+
+actividades:
+  - id: A1_U05_ACT01
+    tipo: "input"
+    descripcion: >
+      El estudiante recibe un mapa sencillo de ciudad ficticia con doce lugares marcados. Escucha
+      (o lee) cuatro descripciones de ruta y debe marcar el lugar de destino en el mapa. En una
+      segunda parte, lee cuatro descripciones de ubicación y las asocia con los lugares del mapa.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-CO-004
+      - A1-SK-CE-003
+
+  - id: A1_U05_ACT02
+    tipo: "output_guiado"
+    descripcion: >
+      Usando el mapa de la actividad anterior, el estudiante escribe frases de ubicación para cinco
+      lugares: 'El banco está al lado del supermercado'. Luego recibe punto de partida y destino y
+      escribe instrucciones de ruta en tres o cuatro pasos con contracciones y verbos de movimiento
+      correctos. El agente verifica el uso de estar, preposiciones y contracciones al/del.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-014
+      - A1-SK-CO-004
+
+  - id: A1_U05_ACT03
+    tipo: "practica"
+    descripcion: >
+      El agente actúa como transeúnte que conoce la ciudad y el estudiante como turista. El estudiante
+      pide indicaciones para cuatro destinos distintos con fórmulas variadas ('Perdona, ¿sabes dónde
+      está...?', '¿Hay un banco por aquí?'). El agente da instrucciones que el estudiante sigue en el
+      mapa. Luego los roles se invierten. Retroalimentación sobre estar locativo, preposiciones y al/del.
+    duracion_estimada: "30–35 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-014
+      - A1-SK-CO-004
+      - A1-SK-IO-003
+
+  - id: A1_U05_ACT04
+    tipo: "aplicacion"
+    descripcion: >
+      El estudiante recibe un mapa con punto de partida y tres destinos (banco, farmacia, museo).
+      Sin apoyo, debe: (1) preguntar al agente por el primer destino; (2) dar instrucciones completas
+      para llegar a los dos destinos restantes; (3) describir la ubicación de dos lugares adicionales.
+      Si no comprende una instrucción, debe pedir en español que la repitan o clarifiquen.
+      No hay apoyo de vocabulario visible.
+    duracion_estimada: "25–30 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-014
+      - A1-SK-CO-004
+      - A1-SK-CE-003
+      - A1-SK-IO-003
+
+recursos_recomendados:
+  - "Aula Internacional Nueva Edición 1 (A1), Editorial Difusión — unidad sobre la ciudad y la orientación"
+  - "ELE Actual A1, SM — sección de verbos de movimiento y preposiciones de lugar"
+  - "Mapas en línea de ciudades hispanohablantes (Google Maps, OpenStreetMap): vocabulario en contexto real"
+  - "Español en marcha 1, SGEL — ejercicios de estar locativo y contracciones"
+  - "Videos de YouTube de turistas pidiendo indicaciones en Madrid, Ciudad de México o Buenos Aires"
+
+criterios_evaluacion:
+  - id: A1-CR-014
+    descripcion: "El estudiante pregunta dónde está un lugar usando las fórmulas apropiadas"
+    nivel_minimo: >
+      Formula la pregunta de ubicación de forma reconocible ('¿Dónde está el banco?' o '¿Hay una
+      farmacia cerca?'), aunque con errores de pronunciación o estructura menores.
+    nivel_optimo: >
+      Formula la pregunta con la fórmula apropiada para el contexto (formal/informal), usa la
+      contracción al cuando corresponde y adapta la pregunta si el interlocutor no entiende.
+
+  - id: A1-CR-015
+    descripcion: "El estudiante da instrucciones de ruta comprensibles usando verbos de movimiento y adverbios de dirección"
+    nivel_minimo: >
+      Produce una ruta de al menos dos pasos con verbos de movimiento reconocibles y al menos un
+      adverbio de dirección, aunque el orden de los pasos sea impreciso.
+    nivel_optimo: >
+      Da instrucciones claras en tres o más pasos con verbos de movimiento correctos, adverbios de
+      dirección precisos y ordinalidad cuando corresponde ('la segunda calle a la derecha').
+
+  - id: A1-CR-016
+    descripcion: "El estudiante describe la ubicación de un lugar usando preposiciones de lugar y el verbo estar"
+    nivel_minimo: >
+      Ubica el lugar con al menos una preposición de lugar reconocible y el verbo estar, aunque la
+      preposición no sea la más precisa.
+    nivel_optimo: >
+      Describe la ubicación con la preposición correcta, usa estar (no ser) de forma consistente
+      y usa las contracciones al/del cuando corresponde.
+
+notas_pedagogicas: >
+  La distinción ser/estar es uno de los grandes retos del español para anglófonos. Esta unidad
+  introduce estar locativo de forma explícita y contrastiva: dedicar tiempo específico a este
+  contraste antes de pasar a las preposiciones. El error 'El banco es aquí' es muy frecuente.
+
+  Las contracciones al y del son obligatorias y deben automatizarse desde el principio. Un truco
+  mnemotécnico: en español nunca aparece 'a el' ni 'de el' (artículo masculino) — siempre se
+  contraen. La contracción no ocurre con el pronombre 'él': 'Pregunta a él.'
+
+  Las instrucciones de ruta son muy practicables fuera del aula: recomendar al estudiante que
+  use Google Maps en español para su barrio o ciudad como herramienta de práctica autónoma.
+
+  El agente debe dar instrucciones a velocidad moderada con pausas entre pasos, y debe ser capaz
+  de repetir o simplificar cuando el estudiante lo solicite (habilidad A1-SK-IO-003).
+
+perfil_aprendiz:
+  motivacion_principal:
+    - "Viajes: orientarse en una ciudad hispanohablante es necesidad básica e inmediata del viajero"
+    - "Vida cotidiana: pedir y dar indicaciones es una habilidad de uso diario en ciudades hispanas"
+    - "Interés por la geografía urbana hispana: explorar ciudades como Madrid, Ciudad de México o Buenos Aires"
+  dificultades_esperadas:
+    - "Confusión ser/estar para localización: el error más frecuente y el que más tiempo tarda en corregirse"
+    - "Preposiciones de lugar compuestas: 'al lado de', 'enfrente de' son multipalabras que se simplifican"
+    - "Contracciones al/del: el estudiante puede olvidarlas bajo presión comunicativa"
+  adaptaciones_posibles:
+    - "Viaje inminente a ciudad concreta: personalizar el mapa de práctica con la ciudad real a visitar"
+    - "Dificultades de orientación espacial: aumentar el tiempo de input con más mapas antes de exigir producción"
+    - "Conocimiento de lenguas romances: la distinción ser/estar es exclusiva del español; dedicar más tiempo a este contraste"
+
+estado: "revisado"

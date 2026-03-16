@@ -1,0 +1,241 @@
+id: A1_U07
+titulo: "¿Qué te gusta? El tiempo libre"
+nivel: A1
+numero_unidad: 7
+
+tema_central: >
+  El estudiante aprende a expresar gustos y preferencias sobre actividades de ocio, y a preguntar
+  y responder sobre los gustos del interlocutor. La situación comunicativa central es una conversación
+  informal entre dos personas que se están conociendo y comparan sus aficiones para proponer un
+  plan de fin de semana.
+
+duracion_estimada: "4–5 horas de práctica activa"
+
+unidades_prerequisito:
+  - A1_U01
+  - A1_U04
+
+funciones_comunicativas:
+  - "Expresar gustos positivos: Me gusta mucho la música. Me encanta viajar."
+  - "Expresar gustos negativos: No me gusta nada el fútbol. Odio madrugar."
+  - "Expresar grado de intensidad: Me gusta bastante el cine. Me interesa un poco la política."
+  - "Preguntar sobre gustos del interlocutor: ¿Y a ti? ¿Te gusta cocinar?"
+  - "Hacer propuestas de ocio y aceptar/rechazar: ¿Vamos al cine? Sí, me parece bien. / Lo siento, no puedo."
+
+vocabulario_clave:
+  - campo: "Actividades de ocio"
+    terminos:
+      - "escuchar música"
+      - "ver películas / series"
+      - "leer (libros, revistas)"
+      - "viajar"
+      - "cocinar"
+      - "hacer deporte"
+      - "salir con amigos"
+      - "jugar a videojuegos"
+      - "ir al teatro / al cine / a conciertos"
+      - "bailar"
+      - "pintar"
+  - campo: "Expresiones de intensidad"
+    terminos:
+      - "me encanta / me gusta mucho"
+      - "me gusta bastante"
+      - "me gusta un poco / me interesa"
+      - "no me gusta mucho"
+      - "no me gusta nada / odio"
+      - "me da igual"
+  - campo: "Expresiones de acuerdo y desacuerdo"
+    terminos:
+      - "¿Y a ti? / ¿Y a usted?"
+      - "¿Te gusta...? / ¿Qué te gusta hacer?"
+      - "A mí también."
+      - "A mí tampoco."
+      - "A mí sí."
+      - "A mí no."
+  - campo: "Géneros musicales y cinematográficos"
+    terminos:
+      - "la música pop, el rock, el jazz, la música clásica"
+      - "la salsa, el reggaetón"
+      - "las películas de acción, de comedia, de terror, de ciencia ficción"
+      - "los documentales"
+
+contenido_gramatical:
+  - tipo: "nuevo"
+    descripcion: "Estructura gustar: pronombre indirecto (me/te/le/nos/os/les) + gusta (singular) / gustan (plural)"
+  - tipo: "nuevo"
+    descripcion: "Verbos similares a gustar: encantar, odiar, interesar, molestar, aburrir — misma estructura"
+  - tipo: "nuevo"
+    descripcion: "Preferir (e>ie): prefiero, prefieres, prefiere — para comparar gustos"
+  - tipo: "nuevo"
+    descripcion: "Acuerdo y desacuerdo: también/tampoco para coincidir; sí/no para contrastar: 'A mí también', 'A mí no'"
+  - tipo: "nuevo"
+    descripcion: "Infinitivo como sujeto de gustar: 'Me gusta nadar', '¿Te gusta cocinar?'"
+  - tipo: "reciclado"
+    descripcion: "Adjetivos para describir géneros: Es muy interesante, Es aburrido"
+  - tipo: "reciclado"
+    descripcion: "Poder + infinitivo para aceptar/rechazar propuestas: No puedo, tengo trabajo (de A1_U08 en anticipación)"
+  - tipo: "contraste_ingles"
+    descripcion: "La estructura gustar es gramaticalmente inversa al inglés: 'Me gusta el fútbol' = 'football pleases me'. El error 'Yo gusto el fútbol' es calco directo del inglés 'I like football'. Con sustantivos plurales el verbo también es plural: 'Me gustan las películas'"
+
+contenido_fonetico:
+  - "Entonación exclamativa: '¡Me encanta!' [↗–↘], '¡Qué interesante!' — curva ascendente-descendente marcada"
+  - "Pronunciación de gu antes de e/i: guitarra [giˈtaɾa], guión — la u no se pronuncia"
+  - "Énfasis contrastivo: 'A MÍ sí me gusta' — el acento tónico en mí marca el contraste con el interlocutor"
+  - "La jota /x/ en vocabulario de ocio: jugar, jardín, viaje — fricativa velar sorda"
+
+habilidades_objetivo:
+  - A1-SK-EO-011
+  - A1-SK-CO-006
+  - A1-SK-IO-004
+  - A1-SK-EE-002
+
+declaraciones_puedo_hacer:
+  - "Puedo decir qué actividades me gustan mucho, bastante, un poco o nada en español."
+  - "Puedo preguntar a alguien qué le gusta hacer en su tiempo libre y entender su respuesta."
+  - "Puedo expresar acuerdo o desacuerdo con los gustos de otra persona: 'A mí también / A mí no'."
+  - "Puedo hacer una propuesta de plan de ocio y aceptar o rechazar la propuesta del interlocutor."
+  - "Puedo escribir un texto breve sobre mis aficiones y actividades favoritas."
+
+contenido_cultural:
+  nota: >
+    La tertulia es una tradición cultural hispanohablante: reunión informal para conversar sobre
+    temas de interés común (política, arte, deportes), generalmente en un café o bar. La cultura
+    del café como espacio social sigue siendo fundamental: tomar un café es un acto social de
+    duración mucho mayor que en la cultura angloamericana. Las conversaciones sobre gustos y
+    aficiones son el contenido natural de estas interacciones.
+  variacion_regional: >
+    Los deportes más populares varían por país: el fútbol es transversal, pero el béisbol es el
+    deporte rey en República Dominicana, Cuba, Venezuela y Puerto Rico; el pádel ha crecido
+    enormemente en España; la lucha libre es parte de la cultura popular mexicana.
+    La sobremesa — tiempo de conversación después de comer sin levantarse de la mesa — es un
+    concepto sin equivalente en inglés que refleja la valoración del tiempo social en la cultura hispana.
+  contraste_cultural: >
+    En la cultura anglófona, los 'small talk' sobre gustos son frecuentes pero breves. En las
+    culturas hispanohablantes, las conversaciones sobre aficiones pueden ser largas y apasionadas,
+    con expresiones de opinión más directas. Decir 'eso me parece horrible' no se percibe necesariamente
+    como crítica personal al interlocutor sino como expresión de gustos propios.
+
+actividades:
+  - id: A1_U07_ACT01
+    tipo: "input"
+    descripcion: >
+      El estudiante escucha (o lee) tres monólogos breves en los que tres personas describen sus
+      aficiones con diferente grado de intensidad (encanta, gusta mucho, gusta un poco, no gusta nada).
+      Completa una tabla (persona / actividad / grado de gusto) e identifica coincidencias y diferencias.
+      En una segunda parte, lee tres mensajes de un foro de aficiones y los asocia con perfiles de usuario.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-CO-006
+
+  - id: A1_U07_ACT02
+    tipo: "output_guiado"
+    descripcion: >
+      El estudiante clasifica doce actividades de ocio en cuatro columnas según su grado de gusto
+      personal: 'me encanta', 'me gusta bastante', 'me gusta un poco', 'no me gusta nada'. Luego
+      elige cinco actividades y escribe cinco frases con la estructura correcta de gustar: 'Me encanta
+      escuchar música. No me gustan nada los documentales.' El agente verifica la concordancia
+      gusta/gustan con el sujeto.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-011
+      - A1-SK-EE-002
+
+  - id: A1_U07_ACT03
+    tipo: "practica"
+    descripcion: >
+      El agente inicia una conversación sobre aficiones con variedad de estructuras: '¿Te gusta la
+      música?', '¿Qué tipo de películas te gustan?', '¿Prefieres el cine o el teatro?'. El estudiante
+      responde y hace las mismas preguntas al agente. El agente expresa sus propios gustos ficticios y
+      el estudiante reacciona con expresiones de acuerdo/desacuerdo: 'A mí también', 'A mí no', 'Pues
+      a mí sí'. Retroalimentación sobre estructura de gustar y concordancia.
+    duracion_estimada: "30–35 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-011
+      - A1-SK-CO-006
+      - A1-SK-IO-004
+
+  - id: A1_U07_ACT04
+    tipo: "aplicacion"
+    descripcion: >
+      El agente y el estudiante deben ponerse de acuerdo sobre un plan de fin de semana. El agente
+      propone una actividad y el estudiante puede aceptar, rechazar o proponer una alternativa. La
+      conversación debe incluir: al menos tres gustos propios expresados, dos preguntas sobre los gustos
+      del agente, reacciones de acuerdo o desacuerdo, y cierre con un plan concreto. Sin apoyo visible.
+      Retroalimentación sobre gustar, concordancia y expresiones de acuerdo al final.
+    duracion_estimada: "25–30 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-011
+      - A1-SK-CO-006
+      - A1-SK-IO-004
+      - A1-SK-EE-002
+
+recursos_recomendados:
+  - "Aula Internacional Nueva Edición 1 (A1), Editorial Difusión — unidad sobre el tiempo libre y los gustos"
+  - "ELE Actual A1, SM — sección de verbos tipo gustar"
+  - "Gramática básica del estudiante de español, Coste et al., Difusión — sección: gustar y verbos similares"
+  - "Encuestas de ocio y tiempo libre en periódicos hispanohablantes: input auténtico de opinión"
+  - "Español en marcha 1, SGEL — ejercicios de acuerdo y desacuerdo con gustos"
+
+criterios_evaluacion:
+  - id: A1-CR-020
+    descripcion: "El estudiante expresa gustos y preferencias con la estructura correcta de gustar y el grado de intensidad apropiado"
+    nivel_minimo: >
+      Usa me gusta y no me gusta con al menos tres actividades, aunque cometa errores de concordancia
+      (gusta/gustan) o de pronombre indirecto.
+    nivel_optimo: >
+      Usa gustar con concordancia correcta (gusta + infinitivo o singular / gustan + plural), varía
+      la intensidad (encanta, gusta bastante, no gusta nada) y usa al menos un verbo adicional tipo
+      gustar (encantar, interesar o aburrir).
+
+  - id: A1-CR-021
+    descripcion: "El estudiante pregunta los gustos del interlocutor y reacciona apropiadamente a los gustos expresados"
+    nivel_minimo: >
+      Formula al menos una pregunta sobre gustos del interlocutor ('¿Te gusta...?') y reacciona
+      con 'A mí también' o 'A mí tampoco' de forma reconocible.
+    nivel_optimo: >
+      Formula varias preguntas con estructuras variadas ('¿Qué tipo de música te gusta?', '¿Prefieres...?'),
+      reacciona de forma natural y distingue con precisión entre también/tampoco y sí/no para expresar
+      acuerdo y contraste.
+
+  - id: A1-CR-022
+    descripcion: "El estudiante participa en una negociación de plan de ocio, aceptando, rechazando o proponiendo alternativas"
+    nivel_minimo: >
+      Acepta o rechaza al menos una propuesta de forma comprensible y propone al menos una alternativa,
+      aunque la interacción sea breve o con apoyos del agente.
+    nivel_optimo: >
+      Participa en una negociación de al menos cinco turnos, expresa sus gustos para justificar sus
+      elecciones y cierra la conversación con un plan concreto acordado.
+
+notas_pedagogicas: >
+  La estructura gustar es el reto gramatical central de esta unidad y el que genera más confusión
+  en estudiantes anglófonos porque invierte la relación sujeto-objeto del inglés. La explicación más
+  efectiva es la gramaticalmente precisa: 'el fútbol me gusta' (el fútbol es el sujeto, yo soy el
+  complemento indirecto), no 'yo gusto el fútbol'. Practicar con objetos concretos antes de los
+  infinitivos ayuda a anclar la concordancia.
+
+  El error de concordancia más frecuente es usar gusta con sustantivos plurales: 'Me gusta las
+  películas' en lugar de 'Me gustan las películas'. La corrección sistemática es necesaria para
+  que no se fosilice.
+
+  Las expresiones de acuerdo (a mí también/tampoco) son altamente funcionales en conversación
+  real y motivadoras porque permiten mantener una conversación de gustos con poco vocabulario
+  adicional. Dedicar tiempo específico a este microdiálogo.
+
+  El contexto del plan de fin de semana (ACT04) crea una necesidad comunicativa real: el
+  estudiante debe llegar a un acuerdo con el agente, lo que da propósito al uso de la lengua.
+
+perfil_aprendiz:
+  motivacion_principal:
+    - "Conversación social: expresar gustos es una de las habilidades más demandadas para hacer amigos hispanohablantes"
+    - "Cultura popular hispana: música, cine o deporte de países hispanohablantes como motivación"
+    - "Viajes: conversar sobre gustos con desconocidos en un contexto de ocio (hotel, bar, excursión)"
+  dificultades_esperadas:
+    - "Inversión sujeto-objeto de gustar: 'Yo gusto el fútbol' es sistemático al principio y requiere exposición repetida"
+    - "Concordancia gusta/gustan: tendencia a usar gusta con todo sin diferenciar el número del sujeto"
+    - "Acuerdo/desacuerdo con también/tampoco vs. sí/no: la lógica del contraste no existe igual en inglés"
+  adaptaciones_posibles:
+    - "Interés en música hispana: usar canciones reales como input para géneros musicales y gustos"
+    - "Alta motivación deportiva: centrar el vocabulario de ocio en deportes y organizar la tarea final como propuesta de ver un partido"
+    - "Estudiantes introvertidos: permitir aficiones ficticias en la tarea final para quienes no quieran compartir información personal"
+
+estado: "revisado"

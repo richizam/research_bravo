@@ -1,0 +1,242 @@
+id: A1_U08
+titulo: "Mi trabajo y mis estudios"
+nivel: A1
+numero_unidad: 8
+
+tema_central: >
+  El estudiante aprende a describir su vida profesional o académica en el contexto de una conversación
+  informal de conocimiento mutuo: qué hace, dónde trabaja o estudia, qué habilidades tiene y cómo es
+  su entorno laboral o académico. La situación comunicativa central es una conversación de presentación
+  profesional en un evento social o de networking.
+
+duracion_estimada: "4–5 horas de práctica activa"
+
+unidades_prerequisito:
+  - A1_U01
+  - A1_U06
+
+funciones_comunicativas:
+  - "Describir la profesión: Soy médico / Trabajo de enfermera en un hospital público"
+  - "Describir el lugar de trabajo o estudio: Trabajo en una oficina en el centro. Estudio en la universidad."
+  - "Hablar de habilidades básicas: Sé hablar inglés y francés. Sé programar."
+  - "Expresar capacidad: Puedo trabajar en equipo. No puedo conducir."
+  - "Preguntar por el trabajo o estudios del interlocutor: ¿A qué te dedicas? / ¿Dónde trabajas? / ¿Qué estudias?"
+
+vocabulario_clave:
+  - campo: "Profesiones básicas"
+    terminos:
+      - "el/la médico/a"
+      - "el/la profesor/a"
+      - "el/la ingeniero/a"
+      - "el/la abogado/a"
+      - "el/la enfermero/a"
+      - "el/la cocinero/a"
+      - "el/la arquitecto/a"
+      - "el/la periodista"
+      - "el/la estudiante"
+      - "el/la diseñador/a"
+      - "el/la programador/a"
+  - campo: "Lugares de trabajo"
+    terminos:
+      - "el hospital"
+      - "el colegio"
+      - "la universidad"
+      - "la oficina"
+      - "la empresa"
+      - "la fábrica"
+      - "la tienda"
+      - "el restaurante"
+      - "el despacho"
+  - campo: "Asignaturas y áreas de estudio"
+    terminos:
+      - "matemáticas"
+      - "historia"
+      - "ciencias"
+      - "idiomas"
+      - "literatura"
+      - "derecho"
+      - "medicina"
+      - "arquitectura"
+      - "economía"
+  - campo: "Expresiones de habilidad y capacidad"
+    terminos:
+      - "Sé + infinitivo: Sé hablar inglés / Sé conducir / Sé programar"
+      - "Puedo + infinitivo: Puedo trabajar bajo presión / Puedo viajar"
+      - "¿A qué te dedicas?"
+      - "Trabajo en/de + profesión/lugar"
+      - "Me dedico a + infinitivo"
+
+contenido_gramatical:
+  - tipo: "nuevo"
+    descripcion: "Saber + infinitivo para habilidades adquiridas: 'Sé hablar inglés' — destreza permanente aprendida"
+  - tipo: "nuevo"
+    descripcion: "Poder + infinitivo para capacidad o posibilidad: 'Puedo conducir', 'No puedo trabajar los fines de semana'"
+  - tipo: "nuevo"
+    descripcion: "Ser para profesiones sin artículo: 'Soy médico' (no 'Soy un médico') — diferencia con el inglés"
+  - tipo: "nuevo"
+    descripcion: "Preposiciones en y de con trabajo: trabajar en (lugar) vs. trabajar de (función): 'Trabajo en un hospital de médico'"
+  - tipo: "nuevo"
+    descripcion: "Preguntas para información laboral: ¿A qué te dedicas?, ¿Dónde trabajas?, ¿En qué empresa?"
+  - tipo: "reciclado"
+    descripcion: "Verbos regulares -AR/-ER/-IR (de A1_U01, A1_U03)"
+  - tipo: "reciclado"
+    descripcion: "Verbos ser y tener (de A1_U01, A1_U04)"
+  - tipo: "contraste_ingles"
+    descripcion: "Las profesiones con ser NO llevan artículo: 'Soy médico' vs. inglés 'I am a doctor'. La distinción saber/poder corresponde en muchos contextos al inglés 'can': saber = habilidad aprendida permanente; poder = posibilidad o permiso circunstancial"
+
+contenido_fonetico:
+  - "Pronunciación de profesiones con -or/-ora: profesor/profesora, doctor/doctora — la -a final marca el femenino"
+  - "El sonido /x/ en vocabulario laboral: ingeniero, extranjero, trabajo, jefe — fricativa velar sorda"
+  - "La -d- intervocálica fricativa: dedicado [deðiˈkaðo], abogado [aβoˈɣaðo] — /d/ entre vocales es fricativa, no oclusiva"
+  - "Grupos consonánticos en profesiones: arquitecto [aɾkiˈtekto], psicólogo [siˈkoloɣo] — pronunciación de ps- y -ct-"
+
+habilidades_objetivo:
+  - A1-SK-EO-012
+  - A1-SK-CE-006
+  - A1-SK-EE-002
+  - A1-SK-IO-001
+  - A1-SK-EO-003
+
+declaraciones_puedo_hacer:
+  - "Puedo describir mi profesión o mis estudios de forma comprensible en una conversación informal."
+  - "Puedo decir dónde trabajo o estudio y qué tipo de tareas realizo."
+  - "Puedo expresar mis habilidades usando sé + infinitivo y mis capacidades usando puedo + infinitivo."
+  - "Puedo preguntar a alguien por su trabajo o sus estudios y entender su respuesta."
+  - "Puedo escribir un mensaje breve de presentación profesional de 3 a 5 frases."
+
+contenido_cultural:
+  nota: >
+    El tratamiento (tuteo vs. ustedeo) en el ámbito laboral varía según el país y la empresa.
+    En España, el tú es la norma en la mayoría de empresas, especialmente en sectores tecnológicos
+    y creativos. En México, Colombia, Argentina y muchos países latinoamericanos, el usted en
+    contextos formales es más frecuente. El estudiante debe ser consciente de esta variación antes
+    de asumir que puede tutear a cualquier colega hispanohablante.
+  variacion_regional: >
+    Los sistemas educativos varían: en España, bachillerato y ciclos formativos preceden a grado/máster/doctorado.
+    En México, la preparatoria precede a la licenciatura/maestría/doctorado.
+    En Argentina, la secundaria precede a la carrera universitaria o terciaria. Esta variación puede
+    confundir en conversaciones sobre estudios.
+  contraste_cultural: >
+    En la cultura anglosajona, es frecuente definirse principalmente por la profesión ('I'm a software
+    engineer at Google'). En muchas culturas hispanohablantes, la identidad no se reduce a la profesión
+    con la misma intensidad; la pregunta '¿A qué te dedicas?' puede recibir respuestas más matizadas.
+
+actividades:
+  - id: A1_U08_ACT01
+    tipo: "input"
+    descripcion: >
+      El estudiante lee cuatro perfiles profesionales breves (40–60 palabras cada uno) y completa
+      una tabla: profesión, lugar de trabajo, habilidades mencionadas, aspecto de la rutina laboral.
+      Luego escucha (o lee) dos correos electrónicos de presentación profesional y extrae los datos
+      clave de cada persona.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-CE-006
+      - A1-SK-CO-002
+
+  - id: A1_U08_ACT02
+    tipo: "output_guiado"
+    descripcion: >
+      El estudiante recibe una plantilla de presentación profesional con espacios en blanco y la
+      completa con sus propios datos: nombre, profesión, lugar de trabajo/estudio, tres habilidades
+      (sé + infinitivo) y dos capacidades (puedo + infinitivo). Luego transforma el texto en primera
+      persona a tercera persona sobre un compañero ficticio. El agente verifica ser sin artículo con
+      profesiones y la distinción saber/poder.
+    duracion_estimada: "20–25 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-012
+      - A1-SK-EE-002
+
+  - id: A1_U08_ACT03
+    tipo: "practica"
+    descripcion: >
+      El agente simula ser un participante de un evento de networking y hace preguntas sobre el
+      trabajo o estudios del estudiante: '¿A qué te dedicas?', '¿Dónde trabajas?', '¿Qué sabes hacer?',
+      '¿Puedes viajar por trabajo?'. El estudiante responde y a su vez pregunta al agente. En una
+      segunda ronda, el agente presenta un perfil ficticio y el estudiante hace preguntas para obtener
+      más información. Retroalimentación sobre saber/poder, ser sin artículo y preposiciones en/de.
+    duracion_estimada: "30–35 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-012
+      - A1-SK-IO-001
+      - A1-SK-EO-003
+
+  - id: A1_U08_ACT04
+    tipo: "aplicacion"
+    descripcion: >
+      El estudiante y el agente simulan haberse conocido en un evento profesional. El estudiante debe:
+      (1) saludar e iniciar la conversación; (2) presentarse con nombre, profesión, empresa/universidad
+      y ciudad; (3) describir tres habilidades y dos aspectos de su rutina laboral; (4) preguntar al
+      agente por su trabajo y reaccionar; (5) proponer continuar el contacto. Sin apoyo escrito.
+      Retroalimentación completa al final.
+    duracion_estimada: "25–30 minutos"
+    habilidades_trabajadas:
+      - A1-SK-EO-012
+      - A1-SK-CE-006
+      - A1-SK-EE-002
+      - A1-SK-IO-001
+      - A1-SK-EO-003
+
+recursos_recomendados:
+  - "Aula Internacional Nueva Edición 1 (A1), Editorial Difusión — unidad sobre el trabajo y los estudios"
+  - "ELE Actual A1, SM — sección de profesiones y verbos saber/poder"
+  - "Gramática básica del estudiante de español, Coste et al., Difusión — sección: saber vs. poder"
+  - "LinkedIn en español: para explorar perfiles profesionales reales y vocabulario auténtico de trabajo"
+  - "Portales de empleo hispanohablantes (Infojobs.es, OCC.com.mx): descripciones de trabajo como input auténtico"
+
+criterios_evaluacion:
+  - id: A1-CR-023
+    descripcion: "El estudiante describe su profesión, lugar de trabajo y al menos dos habilidades de forma comprensible"
+    nivel_minimo: >
+      Menciona su profesión y lugar de trabajo de forma comprensible, y usa saber o poder con al menos
+      una habilidad, aunque la preposición (en/de) sea incorrecta.
+    nivel_optimo: >
+      Describe su profesión (sin artículo con ser), lugar de trabajo (con la preposición en correcta) y
+      al menos dos habilidades distinguiendo saber (habilidad aprendida) de poder (capacidad o posibilidad).
+
+  - id: A1-CR-024
+    descripcion: "El estudiante pregunta por el trabajo o estudios del interlocutor y entiende la respuesta"
+    nivel_minimo: >
+      Formula al menos una pregunta sobre la profesión del interlocutor ('¿A qué te dedicas?' o
+      '¿Dónde trabajas?') y comprende una respuesta con vocabulario básico.
+    nivel_optimo: >
+      Formula varias preguntas con estructuras variadas ('¿En qué empresa trabajas?', '¿Desde cuándo?',
+      '¿Te gusta tu trabajo?') y reacciona de forma natural a las respuestas.
+
+  - id: A1-CR-025
+    descripcion: "El estudiante escribe un texto breve de presentación profesional coherente de 3 a 5 frases"
+    nivel_minimo: >
+      Produce un texto de al menos tres frases con información básica (nombre, profesión, lugar de
+      trabajo), aunque con errores de concordancia o vocabulario.
+    nivel_optimo: >
+      Escribe un texto de 4 a 5 frases con nombre, profesión sin artículo, lugar de trabajo,
+      habilidades (sé/puedo) y al menos un dato personal relevante; el texto es coherente y legible.
+
+notas_pedagogicas: >
+  La distinción saber/poder es difícil para el anglófono porque ambos se traducen como 'can' en
+  muchos contextos. La clave es el ejemplo contrastivo: 'Sé conducir' (tengo el carné, lo aprendí)
+  pero 'No puedo conducir hoy' (no es posible hoy, quizá el coche está averiado). Saber implica
+  destreza permanente; poder implica posibilidad o permiso en el momento.
+
+  El uso de ser con profesiones sin artículo indefinido es contraintuitivo para el anglófono
+  ('I am a doctor' → 'Soy médico'). Aunque se introduce en A1_U01, en esta unidad se consolida
+  y se contrasta con el uso del artículo cuando hay adjetivo modificador: 'Soy un médico muy dedicado'.
+
+  El contexto del networking es especialmente motivador para estudiantes con objetivos profesionales:
+  simular una conversación real con el propio vocabulario profesional aumenta la retención.
+
+perfil_aprendiz:
+  motivacion_principal:
+    - "Trabajo con hispanohablantes: el estudiante que trabaja en un entorno hispano encuentra esta unidad directamente aplicable"
+    - "Desarrollo profesional: presentarse en español en entornos de negocios internacionales"
+    - "Estudios en el extranjero: el estudiante que planea estudiar en un país hispanohablante necesita este vocabulario"
+  dificultades_esperadas:
+    - "Distinción saber/poder: la equivalencia con 'can' en inglés genera confusión sistemática que requiere ejemplos contrastivos"
+    - "Ser sin artículo con profesiones: el estudiante anglófono insiste en añadir 'un/una' por transferencia directa"
+    - "Preposiciones en/de con trabajo: la estructura doble 'trabajo en un hospital de médico' resulta compleja"
+  adaptaciones_posibles:
+    - "Vocabulario técnico de sector específico: ampliar con términos de tecnología, salud, educación según el área del estudiante"
+    - "Estudiantes en transición laboral: practicar descripción de profesión anterior y aspiración futura"
+    - "Estudiantes universitarios: centrar el vocabulario en asignaturas, facultades y vida académica"
+
+estado: "revisado"
